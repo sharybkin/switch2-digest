@@ -3,42 +3,168 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101510">
-  <meta name="description" content="Новости приложений, портов и homebrew для Nintendo Switch 2 — со ссылками на источники.">
-  <title>Switch 2 — Scene Watch</title>
+  <meta name="theme-color" content="#0b0d0b">
+  <meta name="description" content="Проверенный дайджест приложений, портов и обновлений Nintendo Switch 2. Срез на 12 декабря 2026 года.">
+  <title>Switch 2 Scene Watch — 12 декабря 2026</title>
   <style>
-    :root{color-scheme:dark;--bg:#101510;--panel:#171e19;--line:#2b352e;--text:#edf3ed;--muted:#a0ada2;--green:#b7ef74;--orange:#ffbd75;--blue:#8dc8ff;--radius:18px}
-    *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 82% 0%,#263526 0,transparent 35%),var(--bg);color:var(--text);font:16px/1.55 ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
-    a{color:inherit}.wrap{max-width:1080px;margin:auto;padding:28px 22px 56px}.top{display:flex;align-items:center;justify-content:space-between;gap:16px;border-bottom:1px solid var(--line);padding-bottom:18px}.brand{display:flex;align-items:center;gap:12px;font-weight:750;letter-spacing:-.03em}.mark{width:34px;height:34px;border:2px solid var(--green);border-radius:11px;display:grid;place-items:center;color:var(--green);font-size:19px}.tag{border:1px solid var(--line);border-radius:999px;padding:6px 11px;color:var(--muted);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
-    .intro{padding:58px 0 34px;max-width:740px}.eyebrow{color:var(--green);font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}.intro h1{font-size:clamp(38px,7vw,68px);line-height:.98;letter-spacing:-.065em;margin:15px 0 18px}.intro p{max-width:610px;color:var(--muted);font-size:17px;margin:0}.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:20px}.bar strong{font-size:14px}.filters{display:flex;gap:8px;flex-wrap:wrap}.filter{font:inherit;font-size:12px;color:var(--muted);background:transparent;border:1px solid var(--line);border-radius:999px;padding:7px 11px}.filter.active{color:var(--bg);background:var(--green);border-color:var(--green);font-weight:700}
-    .empty{min-height:250px;border:1px dashed #3b493d;border-radius:var(--radius);background:linear-gradient(145deg,#172019,#131914);display:grid;place-items:center;text-align:center;padding:32px}.empty-inner{max-width:440px}.empty .glyph{font-size:30px;color:var(--green)}.empty h2{font-size:21px;letter-spacing:-.025em;margin:10px 0 8px}.empty p{color:var(--muted);margin:0}.section-title{font-size:12px;text-transform:uppercase;letter-spacing:.14em;color:var(--muted);margin:30px 0 12px}.sources{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.source{border:1px solid var(--line);background:#141a15;border-radius:14px;padding:16px}.source b{display:block;font-size:14px;margin-bottom:5px}.source span{display:block;color:var(--muted);font-size:12px}.foot{margin-top:34px;padding-top:16px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:14px;color:var(--muted);font-size:12px}.foot a{color:var(--green);text-decoration:none}.foot a:hover{text-decoration:underline}
-    @media(max-width:640px){.wrap{padding:18px 16px 36px}.intro{padding:44px 0 27px}.bar{align-items:flex-start;flex-direction:column}.sources{grid-template-columns:1fr}.foot{flex-direction:column}}
+    :root{color-scheme:dark;--bg:#0b0d0b;--panel:#121612;--line:#29312b;--text:#edf1ed;--muted:#a3ada4;--soft:#758077;--green:#b7ef74;--amber:#f2c078;--blue:#8dc8ff;--radius:14px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.58 ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+    a{color:inherit;text-underline-offset:3px}a:hover{color:var(--green)}button{font:inherit}.wrap{max-width:1120px;margin:auto;padding:20px 24px 60px}.top{min-height:54px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);gap:14px}.brand{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:750;letter-spacing:.11em}.mark{width:26px;height:26px;display:grid;place-items:center;border:1px solid var(--green);border-radius:8px;color:var(--green);font-size:10px;letter-spacing:0}.top-meta{color:var(--muted);font-size:12px}.intro{padding:42px 0 25px;display:grid;grid-template-columns:1fr auto;align-items:end;gap:22px}.eyebrow,.section-label{color:var(--green);font-size:11px;font-weight:700;letter-spacing:.15em;text-transform:uppercase}.intro h1{font-size:clamp(34px,6vw,58px);letter-spacing:-.055em;line-height:1.02;margin:11px 0 13px}.intro p{max-width:690px;color:var(--muted);margin:0;font-size:16px}.cutoff{border:1px solid var(--line);border-radius:999px;padding:8px 12px;color:var(--muted);font-size:12px;white-space:nowrap}
+    .status{display:grid;grid-template-columns:130px 1fr;gap:18px;border:1px solid #3b473b;background:#121912;border-radius:var(--radius);padding:17px 19px;margin:6px 0 30px}.status-label{color:var(--green);font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;padding-top:3px}.status p{margin:0;color:#d9e1d9}.status p+p{margin-top:8px}.status a{color:var(--green)}
+    .section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;padding:0 0 12px;border-bottom:1px solid var(--line);margin-bottom:14px}.section-head h2{margin:4px 0 0;font-size:21px;letter-spacing:-.025em}.filters{display:flex;gap:7px;flex-wrap:wrap}.filter{min-height:38px;padding:7px 12px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--muted);font-size:12px;cursor:pointer}.filter:hover,.filter:focus-visible{border-color:#5b715b;color:var(--text)}.filter[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:#15200f;font-weight:700}.feed{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.story{min-width:0;border:1px solid var(--line);border-radius:var(--radius);background:var(--panel);padding:17px 18px 15px;display:flex;flex-direction:column;min-height:210px}.story[hidden]{display:none}.story-head{display:flex;justify-content:space-between;gap:12px;align-items:center;color:var(--muted);font-size:11px}.kind{border:1px solid var(--line);border-radius:999px;padding:3px 8px;white-space:nowrap;color:var(--muted);font-size:10px;text-transform:uppercase;letter-spacing:.08em}.kind.good{color:var(--green);border-color:#526547}.kind.experimental{color:var(--amber);border-color:#5b4931}.kind.report{color:var(--blue);border-color:#334d63}.story h3{margin:13px 0 7px;font-size:18px;line-height:1.25;letter-spacing:-.025em}.story p{margin:0 0 14px;color:#c0c9c1;font-size:14px}.story-foot{margin-top:auto;padding-top:11px;border-top:1px solid #242b25;color:var(--soft);font-size:12px}.story-foot a{color:var(--green);text-decoration:none;margin-left:4px}.story-foot a:hover{text-decoration:underline}.callout{margin:18px 0 34px;border-left:2px solid var(--amber);padding:10px 14px;color:var(--muted);font-size:13px}.callout strong{color:var(--text)}
+    .sources-section{margin-top:36px;border-top:1px solid var(--line);padding-top:24px}.sources-section h2{font-size:20px;margin:5px 0 8px}.sources-intro{max-width:760px;color:var(--muted);font-size:14px;margin:0 0 16px}.source-groups{display:grid;grid-template-columns:1fr 1fr;gap:10px}.source-group{border:1px solid var(--line);border-radius:12px;background:#101411;padding:15px 16px}.source-group h3{font-size:13px;margin:0 0 7px}.source-group p{margin:0;color:var(--muted);font-size:13px}.source-group a{color:var(--green)}details.all-sources{margin-top:16px;border:1px solid var(--line);border-radius:12px;background:#101411;padding:13px 15px}details summary{cursor:pointer;color:var(--text);font-size:13px;font-weight:650}details ol{padding-left:22px;margin:12px 0 2px;color:var(--muted);font-size:12px}details li{padding:3px 0;overflow-wrap:anywhere}details li a{color:#c6d1c6}.fineprint{color:var(--soft);font-size:12px;margin:20px 0 0}.footer{margin-top:30px;padding-top:15px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;color:var(--soft);font-size:12px}.footer a{color:var(--green);text-decoration:none}.footer a:hover{text-decoration:underline}:focus-visible{outline:2px solid var(--green);outline-offset:3px}
+    @media(max-width:720px){.wrap{padding:16px 15px 42px}.intro{grid-template-columns:1fr;padding:34px 0 22px}.cutoff{justify-self:start}.status{grid-template-columns:1fr;gap:4px}.section-head{align-items:flex-start;flex-direction:column}.feed,.source-groups{grid-template-columns:1fr}.story{min-height:0}.footer{flex-direction:column}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
   </style>
 </head>
 <body>
   <main class="wrap">
     <header class="top">
-      <div class="brand"><span class="mark" aria-hidden="true">S</span><span>SCENE WATCH</span></div>
-      <span class="tag">Nintendo Switch 2</span>
+      <div class="brand"><span class="mark" aria-hidden="true">S2</span><span>SCENE WATCH</span></div>
+      <div class="top-meta">Независимый русскоязычный дайджест</div>
     </header>
+
     <section class="intro" aria-labelledby="page-title">
-      <div class="eyebrow">Независимый дайджест</div>
-      <h1 id="page-title">Что нового<br>в сцене Switch 2</h1>
-      <p>Приложения, игровые порты и важные обновления — коротко, с датами и ссылками на первоисточники.</p>
+      <div>
+        <div class="eyebrow">Nintendo Switch 2 · приложения · порты · сцена</div>
+        <h1 id="page-title">Что нового<br>в сцене Switch 2</h1>
+        <p>Короткие заметки о релизах и важных изменениях. Сначала — первоисточник; форумные сообщения помечаются как сообщения сообщества, а не как подтверждённые факты.</p>
+      </div>
+      <div class="cutoff">Срез на 12 декабря 2026</div>
     </section>
-    <section aria-label="Лента новостей">
-      <div class="bar"><strong>Последние обновления</strong><nav class="filters" aria-label="Категории"><button class="filter active" type="button">Все</button><button class="filter" type="button">Приложения</button><button class="filter" type="button">Порты</button><button class="filter" type="button">Разработка</button></nav></div>
-      <div class="empty"><div class="empty-inner"><div class="glyph" aria-hidden="true">◷</div><h2>Лента пока пуста</h2><p>Сейчас подключим автоматический сбор источников. Здесь будут появляться только найденные публикации — без выдуманных новостей.</p></div></div>
-    </section>
-    <section aria-labelledby="sources-title">
-      <h2 id="sources-title" class="section-title">Как устроен дайджест</h2>
-      <div class="sources">
-        <div class="source"><b>Первоисточники</b><span>Релизы и объявления разработчиков в приоритете.</span></div>
-        <div class="source"><b>Проверяемость</b><span>У каждой записи будет ссылка и дата публикации.</span></div>
-        <div class="source"><b>Без слухов как фактов</b><span>Неподтверждённое будет явно помечено.</span></div>
+
+    <section class="status" aria-label="Сводка текущего состояния">
+      <div class="status-label">Сейчас важно</div>
+      <div>
+        <p>Официальная версия системы — <strong>23.6.0</strong> (обновление от 10 декабря). В журнале Nintendo указаны исправления стабильности; он не сообщает о совместимости с homebrew.<sup><a href="#source-1">[1]</a></sup></p>
+        <p>По проверенным первоисточникам не удалось подтвердить поддержку 23.6.0 для новых экспериментальных entrypoint’ов. Не считайте форумные заявления подтверждением полного стабильного jailbreak.<sup><a href="#source-2">[2]</a></sup><sup><a href="#source-3">[3]</a></sup></p>
       </div>
     </section>
-    <footer class="foot"><span>Проект для личного использования · обновления ещё не подключены</span><a href="https://github.com/sharybkin/switch2-digest">Исходный код на GitHub ↗</a></footer>
+
+    <section aria-labelledby="updates-title">
+      <div class="section-head">
+        <div>
+          <div class="section-label">Лента</div>
+          <h2 id="updates-title">Последние проверенные сигналы</h2>
+        </div>
+        <nav class="filters" aria-label="Фильтр по категории">
+          <button class="filter" type="button" data-filter="all" aria-pressed="true">Все</button>
+          <button class="filter" type="button" data-filter="apps" aria-pressed="false">Приложения</button>
+          <button class="filter" type="button" data-filter="ports" aria-pressed="false">Порты</button>
+          <button class="filter" type="button" data-filter="scene" aria-pressed="false">Сцена</button>
+        </nav>
+      </div>
+
+      <div class="feed" id="feed">
+        <article class="story" data-category="apps">
+          <div class="story-head"><time datetime="2026-12-12">12 декабря 2026</time><span class="kind experimental">pre-release</span></div>
+          <h3>NX2Linux 0.5.1 Local RC1</h3>
+          <p>Опубликован кандидат локальной сборки Arch Linux ARM с KDE Plasma для Switch 2. Это экспериментальный RC, а не стабильный пользовательский пакет; описание версии и статус сборки — у авторов проекта.</p>
+          <div class="story-foot">Первоисточник <a href="#source-12">[12]</a> · обсуждение <a href="#source-13">[13]</a></div>
+        </article>
+
+        <article class="story" data-category="ports">
+          <div class="story-head"><time datetime="2026-12-12">12 декабря 2026</time><span class="kind report">релиз проекта</span></div>
+          <h3>Need for Speed: Most Wanted (2005) — build для Switch 2</h3>
+          <p>В репозитории опубликована версия <code>1.0.0-Switch2</code>. Это неофициальный порт; публикация билда подтверждена авторским репозиторием, а широкая совместимость независимо не проверялась.</p>
+          <div class="story-foot">Релиз разработчика <a href="#source-14">[14]</a></div>
+        </article>
+
+        <article class="story" data-category="scene">
+          <div class="story-head"><time datetime="2026-12-10">10 декабря 2026</time><span class="kind good">официально</span></div>
+          <h3>Система обновлена до 23.6.0</h3>
+          <p>В примечании Nintendo — общие улучшения стабильности. Совместимость с homebrew или экспериментальными инструментами в официальном журнале не заявлена.</p>
+          <div class="story-foot">Nintendo <a href="#source-1">[1]</a></div>
+        </article>
+
+        <article class="story" data-category="scene">
+          <div class="story-head"><time datetime="2026-12-09">9 декабря 2026</time><span class="kind experimental">эксперимент</span></div>
+          <h3>BedROP: новый пользовательский entrypoint</h3>
+          <p>Тема на GBAtemp ссылается на репозиторий проекта и описывает экспериментальный entrypoint. Обсуждение предупреждает о непредсказуемых сбоях; поддержка текущей 23.6.0 не подтверждена. Это не следует считать стабильным jailbreak.</p>
+          <div class="story-foot">Репозиторий <a href="#source-2">[2]</a> · сообщение сообщества <a href="#source-3">[3]</a></div>
+        </article>
+
+        <article class="story" data-category="apps">
+          <div class="story-head"><time datetime="2026-12-08">8 декабря 2026</time><span class="kind experimental">активная разработка</span></div>
+          <h3>melonDS NX2 v1.2</h3>
+          <p>Обновился порт Nintendo DS-эмулятора для Switch 2. Версия подтверждается релизом разработчика; обсуждение GBAtemp полезно для отслеживания ранних сборок, но совместимость отдельных игр остаётся проектной.</p>
+          <div class="story-foot">Релиз <a href="#source-9">[9]</a> · тема проекта <a href="#source-10">[10]</a></div>
+        </article>
+
+        <article class="story" data-category="apps">
+          <div class="story-head"><time datetime="2026-12-06">6 декабря 2026</time><span class="kind report">релиз проекта</span></div>
+          <h3>KaiTube v1.0.0</h3>
+          <p>Вышел homebrew-клиент YouTube для Switch 2. Аппаратное декодирование вплоть до 4K заявлено в release notes автора; на самой консоли здесь не тестировалось.</p>
+          <div class="story-foot">Релиз разработчика <a href="#source-16">[16]</a></div>
+        </article>
+
+        <article class="story" data-category="apps">
+          <div class="story-head"><time datetime="2026-12-04">4 декабря 2026</time><span class="kind good">релиз</span></div>
+          <h3>RetroArch-S2 v0.5.4</h3>
+          <p>Исправлено зависание PCSX ReARMed, которое могло возникать при отмене seek-команды Pause во время ожидания CD-привода.</p>
+          <div class="story-foot">Релиз разработчика <a href="#source-11">[11]</a></div>
+        </article>
+
+        <article class="story" data-category="scene">
+          <div class="story-head"><time datetime="2026-12-01">1 декабря 2026</time><span class="kind report">инструменты разработки</span></div>
+          <h3>kaiHEN 20261201.1</h3>
+          <p>В релизе описан HEN protocol 14 и новый интерфейс для плагинов. Это изменение developer-инструментария; оно само по себе не подтверждает совместимость с прошивкой 23.6.0.</p>
+          <div class="story-foot">Релизы проекта <a href="#source-8">[8]</a></div>
+        </article>
+
+        <article class="story" data-category="apps">
+          <div class="story-head"><time datetime="2026-11-14">14 ноября 2026</time><span class="kind experimental">ранний тест</span></div>
+          <h3>Dolphin-NX2</h3>
+          <p>Появилась ранняя тестовая сборка порта Dolphin для Switch 2. Это экспериментальная разработка, а не стабильная версия эмулятора.</p>
+          <div class="story-foot">Релизы проекта <a href="#source-15">[15]</a></div>
+        </article>
+      </div>
+      <p class="callout"><strong>О 4PDA:</strong> присланная ссылка <code>st=1600</code> ведёт на страницу 81 из 173, а не на свежие сообщения. Для мониторинга открывайте последнюю страницу; на 12 декабря это страница 173. Статус темы о 23.0.1 — сообщение сообщества, не официальная таблица совместимости.<sup><a href="#source-4">[4]</a></sup><sup><a href="#source-5">[5]</a></sup></p>
+    </section>
+
+    <section class="sources-section" aria-labelledby="sources-title">
+      <div class="section-label">Источники</div>
+      <h2 id="sources-title">Где следить дальше</h2>
+      <p class="sources-intro">Релизы GitHub и страницы самих авторов — первичный слой. GBAtemp, 4PDA и Reddit — радар для новых проектов и пользовательских сообщений; важные заявления проверяйте по релизу или репозиторию.</p>
+      <div class="source-groups">
+        <div class="source-group"><h3>Первичные источники</h3><p>Nintendo — <a href="#source-1">обновления системы [1]</a>. Релизы разработчиков: <a href="#source-8">kaiHEN [8]</a>, <a href="#source-9">melonDS NX2 [9]</a>, <a href="#source-11">RetroArch-S2 [11]</a>, <a href="#source-12">NX2Linux [12]</a>, <a href="#source-14">NFS MW [14]</a>, <a href="#source-15">Dolphin-NX2 [15]</a>, <a href="#source-16">KaiTube [16]</a>.</p></div>
+        <div class="source-group"><h3>Радар сообщества</h3><p><a href="#source-6">GBAtemp Switch 2 [6]</a>, <a href="#source-7">каталог RSS GBAtemp [7]</a>, <a href="#source-4">тема 4PDA [4]</a> и <a href="#source-17">r/switch2hacks [17]</a>. Форумы помогают найти лиды, но не подтверждают совместимость сами по себе.</p></div>
+      </div>
+      <details class="all-sources">
+        <summary>Все проверенные ссылки</summary>
+        <ol>
+          <li id="source-1"><a href="https://www.nintendo.com/fr-fr/Assistance/Nintendo-Switch-2/Informations-sur-la-mise-a-jour-de-la-console-Nintendo-Switch-2-2843738.html" target="_blank" rel="noopener">Nintendo: журнал обновлений системы</a></li>
+          <li id="source-2"><a href="https://github.com/falsidge/bedROP" target="_blank" rel="noopener">BedROP: репозиторий проекта</a></li>
+          <li id="source-3"><a href="https://gbatemp.net/threads/a-new-contender-for-hacking-the-switch-2-bedrop.687418" target="_blank" rel="noopener">BedROP: обсуждение на GBAtemp</a></li>
+          <li id="source-4"><a href="https://4pda.to/forum/index.php?showtopic=1107476&amp;st=1600" target="_blank" rel="noopener">4PDA: указанная страница темы (81/173)</a></li>
+          <li id="source-5"><a href="https://4pda.to/forum/index.php?showtopic=1107476&amp;st=3440" target="_blank" rel="noopener">4PDA: последняя страница на 12.12.2026</a></li>
+          <li id="source-6"><a href="https://gbatemp.net/forums/nintendo-switch-2.776" target="_blank" rel="noopener">GBAtemp: раздел Nintendo Switch 2</a></li>
+          <li id="source-7"><a href="https://rss-index.gbatemp.net" target="_blank" rel="noopener">Каталог RSS GBAtemp</a></li>
+          <li id="source-8"><a href="https://github.com/ouncebrew/kaihen/releases" target="_blank" rel="noopener">kaiHEN: Releases</a></li>
+          <li id="source-9"><a href="https://github.com/Clutch0011/melonDS-NX2/releases" target="_blank" rel="noopener">melonDS NX2: Releases</a></li>
+          <li id="source-10"><a href="https://gbatemp.net/threads/melonds-nx2-1-0-beta-melonds-1-1-port-for-switch-2-kaihen.687036" target="_blank" rel="noopener">melonDS NX2: тема проекта на GBAtemp</a></li>
+          <li id="source-11"><a href="https://github.com/NerdsMcGee/retroarch-s2/releases" target="_blank" rel="noopener">RetroArch-S2: Releases</a></li>
+          <li id="source-12"><a href="https://github.com/EreCore/NX2Linux/releases" target="_blank" rel="noopener">NX2Linux: Releases</a></li>
+          <li id="source-13"><a href="https://gbatemp.net/threads/release-nx2linux-arch-linux-arm-and-kde-plasma-on-nintendo-switch-2.687505" target="_blank" rel="noopener">NX2Linux: обсуждение на GBAtemp</a></li>
+          <li id="source-14"><a href="https://github.com/Pyro1992/nfsmw-Switch2/releases" target="_blank" rel="noopener">Need for Speed: Most Wanted Switch 2 build</a></li>
+          <li id="source-15"><a href="https://github.com/MegaCadeDev/dolphin-nx2/releases" target="_blank" rel="noopener">Dolphin-NX2: Releases</a></li>
+          <li id="source-16"><a href="https://github.com/Sank-kab/KaiTube/releases/tag/v1.0.0" target="_blank" rel="noopener">KaiTube v1.0.0: Release</a></li>
+          <li id="source-17"><a href="https://www.reddit.com/r/switch2hacks" target="_blank" rel="noopener">Reddit: r/switch2hacks</a></li>
+        </ol>
+      </details>
+      <p class="fineprint">Срез собран вручную 12 декабря 2026 года. Автоматический сбор три раза в день пока не подключён. Forum-посты и release notes отражают заявления авторов; независимые тесты здесь не проводились.</p>
+    </section>
+
+    <footer class="footer"><span>Проект для личного использования · ручной выпуск</span><a href="https://github.com/sharybkin/switch2-digest" target="_blank" rel="noopener">Исходный код на GitHub ↗</a></footer>
   </main>
+  <script>
+    const buttons = [...document.querySelectorAll('.filter')];
+    const cards = [...document.querySelectorAll('.story')];
+    buttons.forEach(button => button.addEventListener('click', () => {
+      const filter = button.dataset.filter;
+      buttons.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+      cards.forEach(card => { card.hidden = filter !== 'all' && card.dataset.category !== filter; });
+    }));
+  </script>
 </body>
 </html>
