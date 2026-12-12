@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0b0d0b">
-  <meta name="description" content="Текущий статус запуска Homebrew на Nintendo Switch 2: прошивки, entrypoint'ы, эмуляторы и игровые порты. Срез на 12 декабря 2026 года.">
+  <meta name="description" content="Статус Homebrew на Nintendo Switch 2: прошивки, запуск игр Switch 1/2, игровые порты, тестовые сборки и удобства. Датированный дневной дайджест.">
   <title>Switch 2 Scene Watch — статус Homebrew</title>
   <style>
     :root{color-scheme:dark;--bg:#0b0d0b;--panel:#121612;--panel2:#101411;--line:#29312b;--text:#edf1ed;--muted:#a3ada4;--soft:#758077;--green:#b7ef74;--amber:#f2c078;--blue:#8dc8ff;--red:#ff9a8b;--radius:14px}
@@ -30,7 +30,7 @@
       <div>
         <div class="eyebrow">Nintendo Switch 2 · прошивка · запуск · старые игры</div>
         <h1 id="page-title">Что реально<br>запускается сейчас</h1>
-        <p>В центре — целевая прошивка, способы входа в Homebrew и сборки, которые можно пробовать. Номер системной прошивки, версия kaiHEN и версия игры указаны отдельно.</p>
+        <p>В центре — целевая прошивка и реальная готовность Homebrew, игры Switch 1/2, нативные порты и способы сделать запуск и обновление удобнее. Версии системы, kaiHEN и игры не смешиваются.</p>
       </div>
       <div class="cutoff">Срез на 12 декабря 2026</div>
     </section>
@@ -46,6 +46,50 @@
       <p class="status-copy">Первичный запуск требует точной версии системы и игры, компьютера или Android-устройства в той же сети и Raspberry Pi Pico 2 (либо совместимого Pico). После настройки autoloader должен обходиться без этих устройств и сети; kaiHEN помечен авторами как WIP и имеет широкий системный доступ.<sup><a href="#source-19">[19]</a></sup></p>
     </section>
 
+    <section id="daily-updates" data-date="2026-12-12" aria-labelledby="daily-title">
+      <div class="section-head">
+        <div>
+          <div class="section-label">Дневная лента · даты источников сохранены</div>
+          <h2 id="daily-title">Что нового · 12 декабря 2026</h2>
+        </div>
+        <div class="status-note">После настройки расписания в течение дня будут добавляться только новые подтверждённые сведения.</div>
+      </div>
+      <div class="feed daily-feed">
+        <article class="story">
+          <div class="story-head"><time datetime="2026-12-12">12 декабря</time><span class="kind good">свежий релиз</span></div>
+          <h3>Каталог kaiHEN: 49 приложений</h3>
+          <p>Сборка Installer 20261212-1202 добавила эмулятор Nintendo 64. Число приложений относится к каталогу, а не к количеству игр, проверенных на консоли.</p>
+          <div class="story-foot">Релиз каталога <a href="#source-18">[18]</a></div>
+        </article>
+        <article class="story">
+          <div class="story-head"><time datetime="2026-12-10">10 декабря</time><span class="kind report">версия игры</span></div>
+          <h3>VersionForge · версии игр отдельно от прошивки</h3>
+          <p>В каталог добавлен инструмент управления версией установленной игры, в том числе возвратом к v1.0.0 с сохранением обновления для восстановления. Это не обновление или откат системной прошивки.</p>
+          <div class="story-foot">Релиз каталога <a href="#source-18">[18]</a></div>
+        </article>
+        <article class="story">
+          <div class="story-head"><time datetime="2026-12-10">10 декабря · beta-latest</time><span class="kind report">stable + rolling beta</span></div>
+          <h3>N Launcher · 31 игра Switch 2 / 20 Switch 1</h3>
+          <p>Стабильный v0.0.45 вышел 9 декабря; rolling beta-latest для версии 0.0.45 опубликован 10 декабря. Текущий README проекта перечисляет 31 рабочую запись для Switch 2 и 20 для Switch 1. Матрица содержит примеры вроде Pokopia и Donkey Kong Bananza для Switch 2, Breath of the Wild для Switch 1; часть строк основана на сообщениях сообщества, а «работает» не означает прохождение игры целиком.</p>
+          <div class="story-foot">Релизы <a href="#source-26">[26]</a> · README <a href="#source-27">[27]</a> · матрица <a href="#source-28">[28]</a></div>
+        </article>
+        <article class="story">
+          <div class="story-head"><time datetime="2026-12-08">8 декабря</time><span class="kind report">удобства</span></div>
+          <h3>В каталог добавлены NX2 BreRun и kaiHEN Updater</h3>
+          <p>В выпуске добавлены шесть приложений. Описание каталога приписывает NX2 BreRun запуск игр обеих генераций; kaiHEN Updater обновляет или перезагружает среду без перезапуска консоли. Для BreRun в этом объявлении нет полной матрицы совместимости по играм.</p>
+          <div class="story-foot">Каталог <a href="#source-18">[18]</a> · updater <a href="#source-31">[31]</a></div>
+        </article>
+        <article class="story">
+          <div class="story-head"><time datetime="2026-12-12">Проверено 12 декабря</time><span class="kind report">каталог, не тест</span></div>
+          <h3>Список портов Switch 2 · 60 записей</h3>
+          <p>В категории Game ports каталога Switch 2 Homebrew Library сейчас 60 записей. Это указатель на проекты разной готовности, а не заявление, что каждая игра уже собрана и запускается на прошивке 23.0.1.</p>
+          <div class="story-foot">Каталог проектов <a href="#source-24">[24]</a></div>
+        </article>
+      </div>
+      <p class="callout"><strong>Про даты:</strong> дата у каждой записи — дата публикации релиза/объявления либо дата проверки каталога. Старый проект не выдаётся за сегодняшнюю новость. При смене даты предыдущая лента будет сохранена в архиве ниже.</p>
+      <div id="daily-archive" aria-label="Архив дневных срезов"></div>
+    </section>
+
     <section aria-labelledby="updates-title">
       <div class="section-head">
         <div>
@@ -57,6 +101,8 @@
           <button class="filter" type="button" data-filter="apps" aria-pressed="false">Эмуляторы</button>
           <button class="filter" type="button" data-filter="ports" aria-pressed="false">Порты игр</button>
           <button class="filter" type="button" data-filter="entry" aria-pressed="false">Вход в Homebrew</button>
+          <button class="filter" type="button" data-filter="launch" aria-pressed="false">Запуск игр Switch 1/2</button>
+          <button class="filter" type="button" data-filter="tools" aria-pressed="false">Удобства</button>
         </nav>
       </div>
 
@@ -144,8 +190,59 @@
           <p>Каталог сообщает о 49 доступных приложениях. В этом выпуске добавлен N64-эмулятор; версии и статус отдельных приложений сверяйте по страницам их авторов.</p>
           <div class="story-foot">Каталог проекта <a href="#source-18">[18]</a> · база kaiHEN <a href="#source-19">[19]</a></div>
         </article>
+        <article class="story" data-category="launch">
+          <div class="story-head"><time datetime="2026-12-12">Проверено 12 декабря</time><span class="kind report">матрица проекта</span></div>
+          <h3>N Launcher · тесты игр Switch 1 и Switch 2</h3>
+          <p>В матрице указаны конкретные игры и статусы тестирования на реальном Switch 2. Например, для Pokopia авторы отмечают графику, звук, управление, сохранение и загрузку; по другим играм уровень проверки отличается. Это не независимый тест дайджеста и не гарантия полной проходимости.</p>
+          <div class="story-foot">Стабильный релиз v0.0.45 <a href="#source-26">[26]</a> · список проверок <a href="#source-28">[28]</a></div>
+        </article>
+        <article class="story" data-category="launch">
+          <div class="story-head"><time datetime="2026-12-08">В каталоге с 8 декабря</time><span class="kind report">нет полной матрицы</span></div>
+          <h3>NX2 BreRun · ещё один запускатель игр</h3>
+          <p>Описание каталога заявляет запуск игр обеих генераций. Отдельной полной таблицы проверенных названий в этом объявлении нет, поэтому это фиксируется как доступный маршрут, а не как подтверждение совместимости каждой игры.</p>
+          <div class="story-foot">Объявление каталога <a href="#source-18">[18]</a></div>
+        </article>
+        <article class="story" data-category="tools">
+          <div class="story-head"><time datetime="2026-12-12">Проверено 12 декабря</time><span class="kind experimental">узкий сценарий</span></div>
+          <h3>Обновление системной прошивки через ПК</h3>
+          <p>Найден сторонний Switch2 Local Update Assistant: авторы описывают офлайн-маршрут с участием ПК и Switch 1 для перехода 22.5.0 → 23.0.1. Это не универсальный прямой PC/USB-обновлятор; откат с 23.6.0 в документации не заявлен. Не считать безопасным для другой версии без отдельного подтверждения.</p>
+          <div class="story-foot">Репозиторий проекта <a href="#source-29">[29]</a></div>
+        </article>
+        <article class="story" data-category="tools">
+          <div class="story-head"><time datetime="2026-12-10">Добавлен в каталог 10 декабря</time><span class="kind report">версия игры</span></div>
+          <h3>VersionForge</h3>
+          <p>Инструмент управления обновлениями установленной игры, включая выбор версии 1.0.0 и сохранение обновления для обратного восстановления. Это помогает отслеживать версии игры, но не меняет системную прошивку.</p>
+          <div class="story-foot">Описание в релизе каталога <a href="#source-18">[18]</a></div>
+        </article>
+        <article class="story" data-category="tools">
+          <div class="story-head"><time datetime="2026-12-08">Добавлен в каталог 8 декабря</time><span class="kind good">без перезапуска</span></div>
+          <h3>kaiHEN Updater</h3>
+          <p>Обновляет или перезагружает среду kaiHEN без перезапуска консоли. Это обновление Homebrew-среды, не системной прошивки Nintendo.</p>
+          <div class="story-foot">Описание автора <a href="#source-31">[31]</a> · каталог <a href="#source-18">[18]</a></div>
+        </article>
+        <article class="story" data-category="tools">
+          <div class="story-head"><time datetime="2026-12-12">Проверено 12 декабря</time><span class="kind report">обновления игр</span></div>
+          <h3>Local Update Tool</h3>
+          <p>Проект предназначен для локальной передачи обновлений игр между консолями. Это не обновление системной прошивки; статус проекта и поддерживаемые сценарии нужно сверять с его репозиторием.</p>
+          <div class="story-foot">Репозиторий проекта <a href="#source-30">[30]</a></div>
+        </article>
       </div>
       <p class="callout"><strong>Как читать:</strong> «Stable» — маркировка разработчика, а не наш тест на консоли. Системная прошивка, версия kaiHEN, версия игры и версия приложения — разные вещи. Здесь только статусы и зависимости; пошаговых инструкций по эксплуатации уязвимостей и игровых образов нет.</p>
+    </section>
+
+    <section aria-labelledby="catalogs-title">
+      <div class="section-head">
+        <div>
+          <div class="section-label">Полные списки · разные значения слова «работает»</div>
+          <h2 id="catalogs-title">Каталоги портов и совместимости</h2>
+        </div>
+      </div>
+      <div class="source-groups">
+        <div class="source-group"><h3>Switch 2 · список проектов и портов</h3><p>Категория Game ports содержит 60 записей на 12 декабря. Это каталог для поиска; статус сборки и запуск сверять в репозитории каждого проекта. <a href="#source-24">Открыть каталог [24]</a>.</p></div>
+        <div class="source-group"><h3>Оригинальная Switch · общий индекс портов</h3><p>SwitchPorts собирает программные порты для первой Nintendo Switch. Это полезный список кандидатов, но не таблица совместимости с Switch 2. <a href="#source-25">Открыть индекс [25]</a>.</p></div>
+        <div class="source-group"><h3>Запуск игр Switch 1/2 на Switch 2</h3><p>N Launcher публикует отдельную матрицу названий, статусов и версий теста. Часть результатов авторская, часть — community-validated; «Working» не обещает прохождение до конца. <a href="#source-28">Открыть матрицу [28]</a>.</p></div>
+      </div>
+      <p class="callout"><strong>Критерий для основной ленты:</strong> запись в каталоге не считается готовым портом. Отдельно отмечаются наличие сборки, тест на реальной консоли и статус конкретной игры.</p>
     </section>
 
     <section class="sources-section" aria-labelledby="sources-title">
@@ -153,8 +250,10 @@
       <h2 id="sources-title">Первоисточники и каталог</h2>
       <p class="sources-intro">Основные статусы сверяются по журналу Nintendo и репозиториям авторов. Community-инструменты описывают собственные требования и не являются официальной таблицей поддержки Nintendo.</p>
       <div class="source-groups">
-        <div class="source-group"><h3>Запуск и entrypoint’ы</h3><p><a href="#source-18">Каталог приложений [18]</a>, <a href="#source-19">требования kaiHEN Installer [19]</a>, <a href="#source-23">альтернативные маршруты [23]</a>, <a href="#source-2">BedROP [2]</a>.</p></div>
+        <div class="source-group"><h3>Запуск и entrypoint’ы</h3><p><a href="#source-18">Каталог приложений [18]</a>, <a href="#source-19">требования kaiHEN Installer [19]</a>, <a href="#source-32">статус upstream kaiHEN [32]</a>, <a href="#source-23">альтернативные маршруты [23]</a>, <a href="#source-2">BedROP [2]</a>.</p></div>
         <div class="source-group"><h3>Эмуляторы и порты</h3><p><a href="#source-20">PS1 [20]</a>, <a href="#source-21">Nintendo 64 [21]</a>, <a href="#source-22">SNES [22]</a>, <a href="#source-9">DS [9]</a>, <a href="#source-11">RetroArch [11]</a>, <a href="#source-15">Dolphin [15]</a>, <a href="#source-14">NFS Most Wanted [14]</a>.</p></div>
+        <div class="source-group"><h3>Порты и запуск Switch 1/2</h3><p><a href="#source-24">каталог Switch 2 [24]</a>, <a href="#source-25">индекс Switch 1 [25]</a>, <a href="#source-26">релизы N Launcher [26]</a>, <a href="#source-28">матрица игр [28]</a>.</p></div>
+        <div class="source-group"><h3>Обновления и удобства</h3><p><a href="#source-29">PC-assisted системное обновление [29]</a>, <a href="#source-30">обновления игр [30]</a>, <a href="#source-31">kaiHEN Updater [31]</a>, <a href="#source-18">VersionForge и каталог [18]</a>.</p></div>
         <div class="source-group"><h3>Форумный радар</h3><p><a href="#source-5">4PDA [5]</a> и <a href="#source-6">GBAtemp [6]</a> — только для обнаружения новых сигналов. Даты конкретных постов проверяются отдельно; совместимость подтверждается по репозиториям и релизам авторов.</p></div>
       </div>
       <details class="all-sources">
@@ -174,16 +273,25 @@
           <li id="source-21"><a href="https://github.com/blueshockz47/NS2xN64-Enhanced/releases" target="_blank" rel="noopener">NS2xN64-Enhanced: releases</a></li>
           <li id="source-22"><a href="https://github.com/blueshockz47/NS2xSNES9x/releases" target="_blank" rel="noopener">NS2xSNES9x: releases</a></li>
           <li id="source-23"><a href="https://github.com/cpypwn/mac2jb" target="_blank" rel="noopener">mac2jb: документация альтернативных entrypoint’ов</a></li>
+          <li id="source-24"><a href="https://switch2homebrew.com/projects" target="_blank" rel="noopener">Switch 2 Homebrew Library: каталог проектов и портов</a></li>
+          <li id="source-25"><a href="https://github.com/robzilla10001/SwitchPorts" target="_blank" rel="noopener">SwitchPorts: индекс портов для оригинальной Nintendo Switch</a></li>
+          <li id="source-26"><a href="https://github.com/davidkalil10/n-launcher/releases" target="_blank" rel="noopener">N Launcher: релизы</a></li>
+          <li id="source-27"><a href="https://github.com/davidkalil10/n-launcher/blob/main/README.md" target="_blank" rel="noopener">N Launcher: текущий README</a></li>
+          <li id="source-28"><a href="https://github.com/davidkalil10/n-launcher/blob/main/docs/COMPATIBILITY.md" target="_blank" rel="noopener">N Launcher: матрица совместимости игр Switch 1/2</a></li>
+          <li id="source-29"><a href="https://github.com/TheWizWikii/switch2-local-update-assistant" target="_blank" rel="noopener">Switch2 Local Update Assistant: описание проекта</a></li>
+          <li id="source-30"><a href="https://github.com/AlexTech01/local-update-tool" target="_blank" rel="noopener">Local Update Tool: передача обновлений игр</a></li>
+          <li id="source-31"><a href="https://github.com/ouncebrew/kaihen-updater" target="_blank" rel="noopener">kaiHEN Updater: обновление/перезагрузка kaiHEN</a></li>
+          <li id="source-32"><a href="https://github.com/kaiHEN-NintendoSwitch-2/.github" target="_blank" rel="noopener">kaiHEN: проект и документация</a></li>
         </ol>
       </details>
-      <p class="fineprint">Срез собран вручную 12 декабря 2026 года. Автоматический сбор три раза в день пока не подключён. «Доступно в каталоге» не означает, что каждая игра проверена на реальной консоли.</p>
+      <p class="fineprint">Стартовый срез собран 12 декабря 2026 года. Автозапуски в 08:00, 14:00 и 21:00 ещё ждут часовой пояс; после настройки дневная лента будет пополняться, а прошлые даты сохраняться в архиве. «Есть в каталоге» не означает «проверено на консоли».</p>
     </section>
 
     <footer class="footer"><span>Независимый русскоязычный дайджест · ручной выпуск</span><a href="https://github.com/sharybkin/switch2-digest" target="_blank" rel="noopener">Исходный код на GitHub ↗</a></footer>
   </main>
   <script>
     const buttons = [...document.querySelectorAll('.filter')];
-    const cards = [...document.querySelectorAll('.story')];
+    const cards = [...document.querySelectorAll('#feed .story')];
     buttons.forEach(button => button.addEventListener('click', () => {
       const filter = button.dataset.filter;
       buttons.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
