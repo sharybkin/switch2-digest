@@ -3,58 +3,468 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0b0d0b">
+  <meta name="theme-color" content="#101513">
   <meta name="description" content="Статус Homebrew на Nintendo Switch 2: прошивки, запуск игр Switch 1/2, игровые порты, тестовые сборки и удобства. Датированный дневной дайджест.">
   <title>Switch 2 Scene Watch — статус Homebrew</title>
   <style>
-    :root{color-scheme:dark;--bg:#0b0d0b;--panel:#121612;--panel2:#101411;--line:#29312b;--text:#edf1ed;--muted:#a3ada4;--soft:#758077;--green:#b7ef74;--amber:#f2c078;--blue:#8dc8ff;--red:#ff9a8b;--radius:14px}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.58 ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
-    a{color:inherit;text-underline-offset:3px}a:hover{color:var(--green)}button{font:inherit}.wrap{max-width:1120px;margin:auto;padding:20px 24px 60px}.top{min-height:54px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);gap:14px}.brand{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:750;letter-spacing:.11em}.mark{width:26px;height:26px;display:grid;place-items:center;border:1px solid var(--green);border-radius:8px;color:var(--green);font-size:10px;letter-spacing:0}.top-meta{color:var(--muted);font-size:12px}
-    .intro{padding:34px 0 22px;display:flex;align-items:end;justify-content:space-between;gap:22px}.eyebrow,.section-label{color:var(--green);font-size:11px;font-weight:700;letter-spacing:.15em;text-transform:uppercase}.intro h1{font-size:clamp(34px,5.5vw,54px);letter-spacing:-.055em;line-height:1.04;margin:10px 0 11px}.intro p{max-width:720px;color:var(--muted);margin:0;font-size:15px}.cutoff{border:1px solid var(--line);border-radius:999px;padding:8px 12px;color:var(--muted);font-size:12px;white-space:nowrap}
-    .status{border:1px solid #3b473b;background:#121912;border-radius:var(--radius);padding:17px 19px;margin:0 0 30px}.status-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}.status-label{color:var(--green);font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:700}.status-note{color:var(--muted);font-size:12px}.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid #29342a;border-bottom:1px solid #29342a}.metric{padding:13px 15px 13px 0}.metric+.metric{border-left:1px solid #29342a;padding-left:15px}.metric-label{display:block;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.1em}.metric strong{display:block;margin:4px 0;color:var(--text);font-size:20px;letter-spacing:-.03em}.metric p{margin:0;color:#c0c9c1;font-size:13px}.status-copy{margin:12px 0 0;color:#c0c9c1;font-size:13px}.status-copy strong{color:var(--text)}.status a{color:var(--green)}
-    .section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;padding:0 0 12px;border-bottom:1px solid var(--line);margin-bottom:14px}.section-head h2{margin:4px 0 0;font-size:21px;letter-spacing:-.025em}.filters{display:flex;gap:7px;flex-wrap:wrap}.filter{min-height:38px;padding:7px 12px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--muted);font-size:12px;cursor:pointer}.filter:hover,.filter:focus-visible{border-color:#5b715b;color:var(--text)}.filter[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:#15200f;font-weight:700}
-    .feed{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.story{min-width:0;border:1px solid var(--line);border-radius:var(--radius);background:var(--panel);padding:16px 17px 14px;display:flex;flex-direction:column;min-height:188px}.story[hidden]{display:none}.story-head{display:flex;justify-content:space-between;gap:12px;align-items:center;color:var(--muted);font-size:11px}.kind{border:1px solid var(--line);border-radius:999px;padding:3px 8px;white-space:nowrap;color:var(--muted);font-size:10px;text-transform:uppercase;letter-spacing:.07em}.kind.good{color:var(--green);border-color:#526547}.kind.experimental{color:var(--amber);border-color:#5b4931}.kind.report{color:var(--blue);border-color:#334d63}.kind.risk{color:var(--red);border-color:#67423c}.story h3{margin:12px 0 6px;font-size:17px;line-height:1.28;letter-spacing:-.02em}.story p{margin:0 0 12px;color:#c0c9c1;font-size:13px}.story-foot{margin-top:auto;padding-top:10px;border-top:1px solid #242b25;color:var(--soft);font-size:11px}.story-foot a{color:var(--green);text-decoration:none;margin-left:4px}.story-foot a:hover{text-decoration:underline}.callout{margin:18px 0 34px;border-left:2px solid var(--amber);padding:10px 14px;color:var(--muted);font-size:13px}.callout strong{color:var(--text)}
-    .sources-section{margin-top:36px;border-top:1px solid var(--line);padding-top:24px}.sources-section h2{font-size:20px;margin:5px 0 8px}.sources-intro{max-width:760px;color:var(--muted);font-size:14px;margin:0 0 16px}.source-groups{display:grid;grid-template-columns:1fr 1fr;gap:10px}.source-group{border:1px solid var(--line);border-radius:12px;background:var(--panel2);padding:15px 16px}.source-group h3{font-size:13px;margin:0 0 7px}.source-group p{margin:0;color:var(--muted);font-size:13px}.source-group a{color:var(--green)}details.all-sources{margin-top:16px;border:1px solid var(--line);border-radius:12px;background:var(--panel2);padding:13px 15px}details summary{cursor:pointer;color:var(--text);font-size:13px;font-weight:650}details ol{padding-left:22px;margin:12px 0 2px;color:var(--muted);font-size:12px}details li{padding:3px 0;overflow-wrap:anywhere}details li a{color:#c6d1c6}.fineprint{color:var(--soft);font-size:12px;margin:20px 0 0}.footer{margin-top:30px;padding-top:15px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;color:var(--soft);font-size:12px}.footer a{color:var(--green);text-decoration:none}.footer a:hover{text-decoration:underline}:focus-visible{outline:2px solid var(--green);outline-offset:3px}
-    @media(max-width:720px){.wrap{padding:16px 15px 42px}.intro{align-items:flex-start;flex-direction:column;padding:30px 0 20px}.metrics{grid-template-columns:1fr}.metric{padding:10px 0}.metric+.metric{border-left:0;border-top:1px solid #29342a;padding:10px 0}.status-top{align-items:flex-start;flex-direction:column;gap:3px}.section-head{align-items:flex-start;flex-direction:column}.feed,.source-groups{grid-template-columns:1fr}.story{min-height:0}.footer{flex-direction:column}}
-    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+    :root {
+      color-scheme: dark;
+      --bg: #101513;
+      --panel: #19211e;
+      --ink: #f3f6f1;
+      --body: #d3ddd7;
+      --muted: #acbdb4;
+      --line: #35423c;
+      --green: #c0f68b;
+      --amber: #ffcf8d;
+      --edge: clamp(16px, 4vw, 36px);
+      --nav-space: 104px;
+    }
+    * { box-sizing: border-box }
+    [hidden] { display: none !important }
+    html { scroll-padding-top: var(--nav-space); scroll-padding-bottom: 12px }
+    body {
+      margin: 0; background: var(--bg); color: var(--body);
+      font: 16px/1.53 -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+      overflow-wrap: anywhere;
+    }
+    h1, h2, h3, p, dl, dd, ul { margin: 0 }
+    h1, h2, h3 { color: var(--ink); line-height: 1.2; text-wrap: pretty }
+    h1 { margin-top: 5px; font-size: clamp(28px, 8.5vw, 50px); letter-spacing: -.045em }
+    h1 span, a, button { color: var(--green) }
+    h2 { font-size: clamp(23px, 5.9vw, 32px); letter-spacing: -.035em; text-wrap: balance }
+    h3 { font-size: 19px; line-height: 1.3; letter-spacing: -.018em }
+    a { text-underline-offset: 4px; text-decoration-thickness: 1px }
+    a:hover, summary:hover, button:hover { color: white }
+    button, summary { cursor: pointer }
+    button, input { font: inherit }
+    :focus-visible { outline: 2px solid var(--green); outline-offset: 2px }
+    .skip-link { position: fixed; top: -150px; left: 8px; z-index: 4; background: var(--panel); padding: 12px }
+    .skip-link:focus { top: 8px }
+    .wrap { max-width: 1080px; margin: auto; padding: 0 var(--edge) 32px }
+    .top, .brand, .edition, .site-nav a, .metrics div, summary, .search, .story-head, .footer {
+      display: flex; align-items: center;
+    }
+    .top, .metrics div, summary, .footer { justify-content: space-between; gap: 12px }
+    .top { min-height: 62px; border-bottom: 1px solid var(--line) }
+    .brand { gap: 8px; font-size: 17px; font-weight: 750; color: var(--ink); letter-spacing: -.025em }
+    .brand svg { color: var(--green); flex: none }
+    .edition { min-height: 44px; font-size: 13px; color: var(--muted); text-decoration: none; text-align: right }
+    .edition { flex-direction: column; justify-content: center; align-items: flex-end; line-height: 1.35 }
+    .edition span { color: var(--green); font-weight: 600 }
+    .site-nav span { display: none }
+    .site-nav {
+      position: sticky; top: 0; z-index: 3; background: var(--bg); display: grid;
+      grid-template-columns: 1fr 1fr 1.32fr; border-bottom: 1px solid var(--line);
+      margin-inline: calc(-1 * var(--edge)); padding: 0 var(--edge);
+    }
+    .site-nav a {
+      justify-content: center; min-height: 44px; color: var(--body); text-decoration: none;
+      font-size: 14px; font-weight: 600; padding-inline: 3px; text-align: center;
+    }
+    .site-nav small { font-size: inherit }
+    .site-nav a:hover, .site-nav a:focus-visible { background: var(--panel); color: var(--green); outline-offset: -2px }
+    .site-nav a[aria-current] { color: var(--green); background: #202d23; box-shadow: inset 0 -2px var(--green) }
+    .intro { padding-top: 23px; scroll-margin-top: 76px }
+    .eyebrow, .section-label { color: var(--green); font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .09em }
+    .status, .catalogs, .all-sources, #daily-archive details {
+      background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 0 16px; margin-top: 16px;
+    }
+    .metrics { padding-block: 4px }
+    .metrics div { padding: 9px 0 }
+    .metrics div + div, .profile, .story, .source-group, ol li, .footer { border-top: 1px solid var(--line) }
+    dt { color: var(--muted); font-size: 14px }
+    dd { color: var(--ink); font-size: 17px; font-weight: 700; font-variant-numeric: tabular-nums; text-align: right }
+    .caution { padding: 14px 0 2px; border-top: 1px solid var(--line); font-size: 15px }
+    .caution strong { color: var(--amber); display: block; line-height: 1.35; font-size: 16px; margin-bottom: 6px }
+    .references, .story-foot, .status-note, .fineprint, .footer { color: var(--muted); font-size: 14px }
+    .references a, .story-foot a, .profile a, .source-group a, .footer a {
+      display: inline-block; padding: 11px 0; min-height: 44px; max-width: 100%; vertical-align: middle;
+    }
+    :is(.references, .story-foot, .profile) a { min-width: 44px; text-align: center; font-weight: 600 }
+    .status-note, .section-desc, .sources-intro, .section-label + h2 { margin-top: 8px }
+    .status-note, .section-desc, .sources-intro, .callout { color: var(--muted); max-width: 76ch }
+    summary { min-height: 52px; list-style: none; color: var(--green); font-size: 15px; font-weight: 600; padding: 12px 0 }
+    summary::-webkit-details-marker { display: none }
+    summary::after {
+      content: ""; width: 8px; height: 8px; flex: none; margin: -4px 5px 0 0;
+      border: solid currentColor; border-width: 0 2px 2px 0; transform: rotate(45deg);
+    }
+    details[open] > summary::after { transform: rotate(225deg); margin-top: 4px }
+    .profile p { font-size: 15px }
+    .profile[open] { padding-bottom: 14px }
+    .profile p + p { margin-top: 6px }
+    .section-block, .sources-section { margin-top: 36px }
+    .feed, .source-groups { margin-top: 16px }
+    .story { padding: 18px 0 10px }
+    .story-head { flex-wrap: wrap; gap: 5px 14px; font-size: 13px; line-height: 1.45; color: var(--muted) }
+    .kind { display: inline-flex; gap: 7px; align-items: baseline }
+    .kind::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; flex: none; align-self: center }
+    .good { color: var(--green) }
+    .experimental { color: var(--amber) }
+    .report { color: #9bd1ff }
+    .risk { color: #ffada6 }
+    .story > h3, .story p, .source-group p { margin-top: 8px }
+    .story-foot { margin-top: 3px }
+    .callout { font-size: 15px; padding: 14px 0; border-top: 1px solid var(--line) }
+    .catalogs { margin-top: 4px }
+    .catalogs .source-groups { margin-top: 0 }
+    .search { margin-top: 16px; background: var(--panel); border: 1px solid #576960; border-radius: 8px; color: var(--muted) }
+    .search:focus-within { outline: 2px solid var(--green); outline-offset: 2px }
+    .search label { display: grid; place-items: center; width: 42px; flex: none }
+    .search input { flex: 1; min-width: 0; padding: 0; height: 48px; border: 0; outline: 0; color: var(--ink); background: transparent }
+    .search input::placeholder { color: var(--muted) }
+    .search output { padding-inline: 6px 12px; font-size: 14px; font-variant-numeric: tabular-nums }
+    .empty { margin-top: 12px }
+    .empty button { background: transparent; padding: 0; border: none; min-height: 44px; text-decoration: underline }
+    #programs .story { padding: 0 }
+    #programs summary { padding: 15px 0 }
+    #programs h3 { font-size: 17px }
+    #programs h3 span { display: block; margin-top: 4px; color: var(--muted); font-size: 15px; font-weight: 400; letter-spacing: normal }
+    #programs summary:hover h3, #programs [open] h3 { color: var(--green) }
+    #programs .story-foot { margin-bottom: 12px }
+    .source-group { padding: 16px 0 10px }
+    .source-group h3 { font-size: 17px }
+    .source-group ul { list-style: none; padding: 0; margin-top: 6px }
+    .source-group a { font-size: 15px; min-width: 44px }
+    .story-foot a[href^="https:"]::after { content: " ↗" }
+    .sources-section > h3, .fineprint { margin-top: 24px }
+    ol { padding-left: 30px; color: var(--muted); font-size: 15px; margin: 10px 0 16px }
+    ol li { padding-left: 4px }
+    ol a { display: block; padding: 12px 4px; color: var(--body) }
+    li:target { background: #2c4029; outline: 2px solid var(--green); border-radius: 4px }
+    li:target a, li:target::marker { color: var(--green) }
+    .footer { flex-wrap: wrap; margin-top: 30px; padding-top: 16px }
+    @media (max-width: 370px) {
+      .brand { font-size: 15px; gap: 5px; flex-shrink: 0 }
+      .brand svg { width: 28px }
+      .site-nav a, .edition { font-size: 12px }
+      .edition { text-wrap: balance }
+      .top { gap: 6px }
+      .caution strong { text-wrap: balance }
+      .status { padding-inline: 12px }
+      dd { font-size: 15px }
+      .profile summary { font-size: 14px }
+    }
+    @media (min-width: 680px) {
+      :root { --nav-space: 74px }
+      .top { min-height: 70px }
+      .brand { font-size: 21px }
+      .edition { font-size: 14px; flex-direction: row; align-items: center; gap: 10px }
+      .edition span::after { content: " ↓" }
+      .site-nav { display: flex; justify-content: space-between; margin-inline: 0; padding: 0 }
+      .site-nav a { min-height: 54px; padding-inline: 10px; font-size: 15px }
+      .intro { padding-top: 32px }
+      .section-block, .sources-section { margin-top: 48px }
+      .status { display: grid; grid-template-columns: 1fr 1.1fr; gap: 0 24px; padding: 0 22px }
+      .metrics { align-self: center; padding: 16px 0 }
+      .caution { border: 0; border-left: 1px solid var(--line); padding: 0 0 0 24px; margin: 20px 0 12px }
+      .profile { grid-column: 1 / -1 }
+      .source-groups { display: grid; grid-template-columns: 1fr 1fr; column-gap: 30px }
+      .source-group:last-child:nth-child(odd) { grid-column: 1 / -1 }
+      .feed:not(#programs) > .story { display: grid; grid-template-columns: 36% 1fr; gap: 4px 32px; align-content: start; padding: 24px 0 14px }
+      .story > .story-head { grid-area: 2 / 1; flex-direction: column; align-items: flex-start; margin-top: 8px }
+      .story > h3 { grid-area: 1 / 1; margin: 0; font-size: 21px }
+      .story > p { grid-area: 1 / 2 / 4; margin: 0 }
+      .story > .story-foot { grid-column: 2 }
+      #programs h3 { display: grid; grid-template-columns: 40% 1fr; align-items: baseline; gap: 24px; flex: 1 }
+      #programs h3 span { margin-top: 0; font-size: 16px }
+      #programs .story p, .profile p { max-width: 80ch }
+      .search { max-width: 500px }
+    }
+    @media (min-width: 920px) {
+      .site-nav span { display: inline; white-space: pre }
+      .site-nav small { display: none }
+      .site-nav a { padding-inline: 16px }
+      dt, .caution { font-size: 16px }
+      dd { font-size: 19px }
+      .caution strong { font-size: 18px }
+    }
+    @media (max-height: 430px) {
+      .site-nav { position: static }
+      :root { --nav-space: 12px }
+    }
   </style>
 </head>
 <body>
+  <a class="skip-link" href="#overview">К содержанию</a>
   <main class="wrap">
     <header class="top">
-      <div class="brand"><span class="mark" aria-hidden="true">S2</span><span>SCENE WATCH</span></div>
-      <div class="top-meta">Статус Homebrew · приложения · игровые порты</div>
+      <div class="brand">
+        <svg width="36" height="24" viewBox="0 0 36 24" fill="currentColor" aria-hidden="true">
+          <path fill-rule="evenodd" d="M7 2a7 7 0 0 0-7 7v13h9V2H7ZM4.5 7a2 2 0 1 1 0 4 2 2 0 0 1 0-4ZM27 2v20h2a7 7 0 0 0 7-7V2h-9Zm4.5 11a2 2 0 1 1 0 4 2 2 0 0 1 0-4Z"/>
+          <path d="M12 7q0-5 5-5h3q5 0 5 5v2q0 3-4 5l-5 3v1h9v4H12v-5q0-2 4-4l4-3q1-1 1-2V7q0-1-2-1h-1q-2 0-2 2h-4Z"/>
+        </svg>
+        Scene Watch
+      </div>
+      <a class="edition" href="#daily-updates"><span>К новостям</span><div class="cutoff">Срез на 19 декабря 2026</div></a>
     </header>
 
-    <section class="intro" aria-labelledby="page-title">
-      <div>
-        <div class="eyebrow">Nintendo Switch 2 · прошивка · запуск · старые игры</div>
-        <h1 id="page-title">Что реально<br>запускается сейчас</h1>
-        <p>В центре — целевая прошивка и реальная готовность Homebrew, игры Switch 1/2, нативные порты и способы сделать запуск и обновление удобнее. Версии системы, kaiHEN и игры не смешиваются.</p>
+    <nav class="site-nav" aria-label="Разделы сайта">
+      <a href="#overview">Обзор</a>
+      <a href="#games">Игры<span> и совместимость</span></a>
+      <a href="#applications">Приложения</a>
+      <a href="#scene"><span>Статус сцены</span><small>Сцена</small></a>
+      <a href="#daily-updates">Новости</a>
+      <a href="#sources">Источники</a>
+    </nav>
+
+    <section class="intro" id="overview" aria-labelledby="page-title">
+      <div class="eyebrow">Справочник по Homebrew</div>
+      <h1 id="page-title">Nintendo Switch <span>2</span></h1>
+      <div class="status">
+        <dl class="metrics">
+          <div><dt>Целевая прошивка</dt><dd>23.0.1</dd></div>
+          <div><dt>Среда kaiHEN</dt><dd>20261201.1</dd></div>
+          <div><dt>Каталог</dt><dd>49 приложений</dd></div>
+        </dl>
+        <div class="caution">
+          <strong>23.6.0: совместимость с Homebrew не подтверждена</strong>
+          <p>В журнале Nintendo обновление датировано 10 декабря. Описание запуска на 23.0.1 не гарантирует, что он сработает на 23.6.0.</p>
+          <div class="references">Источники <a href="#source-1">[1]</a> <a href="#source-19">[19]</a></div>
+        </div>
+        <details class="profile">
+          <summary>Версии и первый запуск</summary>
+          <p><b>23.0.1</b> — версия системы для одного из описанных способов запуска, а не версия kaiHEN. <a href="#source-19">[19]</a></p>
+          <p><b>kaiHEN 20261201.1</b> — версия среды из README community-installer. <a href="#source-19">[19]</a></p>
+          <p><b>Каталог приложений.</b> Релиз от 12 декабря добавил эмулятор Nintendo 64. <a href="#source-18">[18]</a></p>
+          <p class="status-copy">Первичный запуск требует точной версии системы и игры, компьютера или Android-устройства в той же сети и Raspberry Pi Pico 2 (либо совместимого Pico). После настройки autoloader должен обходиться без этих устройств и сети; kaiHEN помечен авторами как WIP и имеет широкий системный доступ. <a href="#source-19">[19]</a></p>
+        </details>
       </div>
-      <div class="cutoff">Срез на 19 декабря 2026</div>
+      <p class="status-note">По данным авторов проектов. Независимых тестов на консоли здесь нет.</p>
     </section>
 
-    <section class="status" aria-label="Текущий профиль запуска Homebrew">
-      <div class="status-top"><div class="status-label">Текущий статус Homebrew</div><div class="status-note">Данные проектов и их авторов; независимых тестов на консоли здесь нет</div></div>
-      <div class="metrics">
-        <div class="metric"><span class="metric-label">Системная прошивка-цель</span><strong>23.0.1</strong><p>Такую версию указывает документация одного из актуальных путей запуска kaiHEN. Это не версия самого kaiHEN.<sup><a href="#source-19">[19]</a></sup></p></div>
-        <div class="metric"><span class="metric-label">Среда Homebrew</span><strong>kaiHEN 20261201.1</strong><p>Версия среды, указанная в README community-installer.<sup><a href="#source-19">[19]</a></sup></p></div>
-        <div class="metric"><span class="metric-label">Каталог приложений</span><strong>49 приложений</strong><p>Релиз каталога от 12 декабря добавил эмулятор Nintendo 64.<sup><a href="#source-18">[18]</a></sup></p></div>
+    <section class="section-block" id="games" aria-labelledby="games-title">
+      <div class="section-head"><h2 id="games-title">Игры и совместимость</h2></div>
+      <p class="section-desc">Матрицы и авторские тесты относятся к конкретным играм и версиям; запись в каталоге не гарантирует прохождение.</p>
+      <div class="feed">
+        <article class="story" data-category="launch">
+          <div class="story-head"><time datetime="2026-12-12">Проверено 12 декабря</time><span class="kind report">матрица проекта</span></div>
+          <h3>N Launcher · тесты игр Switch 1 и Switch 2</h3>
+          <p>В матрице указаны конкретные игры и статусы тестирования на реальном Switch 2. Например, для Pokopia авторы отмечают графику, звук, управление, сохранение и загрузку; по другим играм уровень проверки отличается. Это не независимый тест дайджеста и не гарантия полной проходимости.</p>
+          <div class="story-foot">Стабильный релиз v0.0.45 <a href="#source-26">[26]</a> · список проверок <a href="#source-28">[28]</a></div>
+        </article>
+        <article class="story" data-category="launch">
+          <div class="story-head"><time datetime="2026-12-08">В каталоге с 8 декабря</time><span class="kind report">нет полной матрицы</span></div>
+          <h3>NX2 BreRun · ещё один запускатель игр</h3>
+          <p>Описание каталога заявляет запуск игр обеих генераций. Отдельной полной таблицы проверенных названий в этом объявлении нет, поэтому это фиксируется как доступный маршрут, а не как подтверждение совместимости каждой игры.</p>
+          <div class="story-foot">Объявление каталога <a href="#source-18">[18]</a></div>
+        </article>
+        <article class="story" data-category="ports">
+          <div class="story-head"><time datetime="2026-12-12">12 декабря 2026</time><span class="kind report">build 1.0.0-Switch2</span></div>
+          <h3>Need for Speed: Most Wanted (2005)</h3>
+          <p>Немецкую редакцию автор проверил на нескольких гонках; американская пока только загружается. Для USA полный тест игрового процесса ещё не заявлен.</p>
+          <div class="story-foot">Релиз и статус тестов автора <a href="#source-14">[14]</a></div>
+        </article>
       </div>
-      <p class="status-copy"><strong>Важно:</strong> в официальном журнале Nintendo есть обновление системы 23.6.0 от 10 декабря, но оно не подтверждает совместимость Homebrew. Путь, описанный для 23.0.1, нельзя автоматически считать совместимым с 23.6.0.<sup><a href="#source-1">[1]</a></sup><sup><a href="#source-19">[19]</a></sup></p>
-      <p class="status-copy">Первичный запуск требует точной версии системы и игры, компьютера или Android-устройства в той же сети и Raspberry Pi Pico 2 (либо совместимого Pico). После настройки autoloader должен обходиться без этих устройств и сети; kaiHEN помечен авторами как WIP и имеет широкий системный доступ.<sup><a href="#source-19">[19]</a></sup></p>
+      <details class="catalogs">
+        <summary id="catalogs-title">Каталоги портов и совместимости</summary>
+      <div class="source-groups">
+        <div class="source-group"><h3>Switch 2 · список проектов и портов</h3><p>Категория Game ports содержит 60 записей на 12 декабря. Это каталог для поиска; статус сборки и запуск сверять в репозитории каждого проекта. <a href="#source-24">Открыть каталог [24]</a>.</p></div>
+        <div class="source-group"><h3>Оригинальная Switch · общий индекс портов</h3><p>SwitchPorts собирает программные порты для первой Nintendo Switch. Это полезный список кандидатов, но не таблица совместимости с Switch 2. <a href="#source-25">Открыть индекс [25]</a>.</p></div>
+        <div class="source-group"><h3>Запуск игр Switch 1/2 на Switch 2</h3><p>N Launcher публикует отдельную матрицу названий, статусов и версий теста. Часть результатов авторская, часть — community-validated; «Working» не обещает прохождение до конца. <a href="#source-28">Открыть матрицу [28]</a>.</p></div>
+      </div>
+      <p class="callout"><strong>Критерий для основной ленты:</strong> запись в каталоге не считается готовым портом. Отдельно отмечаются наличие сборки, тест на реальной консоли и статус конкретной игры.</p>
+      </details>
     </section>
 
-    <section id="daily-updates" data-date="2026-12-19" aria-labelledby="daily-title">
+    <section class="section-block" id="applications" aria-labelledby="applications-title">
+      <div class="section-head"><h2 id="applications-title">Приложения и их назначение</h2></div>
+      <p class="section-desc">Поиск по названию и назначению. Нажмите на приложение, чтобы узнать об ограничениях.</p>
+      <div class="search" hidden>
+        <label for="app-query">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+        </label>
+        <input id="app-query" type="search" aria-label="Поиск по приложениям и их назначению" placeholder="Например, Linux" aria-controls="programs">
+        <output for="app-query" aria-live="polite"></output>
+      </div>
+      <p class="empty" hidden>Совпадений нет. <button type="button">Сбросить поиск</button></p>
+      <div class="feed" id="programs">
+        <article class="story" data-category="tools">
+          <details>
+            <summary><h3>Moonlight-nx2<span>Стриминг игр с компьютера</span></h3></summary>
+            <div class="story-head"><time datetime="2026-12-21">Проверено 21 декабря 2026</time><span class="kind report">версия 1.2.3 · данные автора</span></div>
+            <p>Клиент для трансляции игр с отдельного ПК на Switch 2: игра работает на компьютере, а не локально на консоли. Нужны совместимая homebrew-среда, подходящий компьютер и сеть. Разработчик проверил улучшение плавности на 1080p60 в доке; портативный режим этого изменения отдельно не проверен.</p>
+            <div class="story-foot"><a href="https://gitlab.com/Azkali/moonlight-nx2/-/releases/v1.2.3">Примечания к выпуску</a></div>
+          </details>
+        </article>
+        <article class="story" data-category="tools">
+          <details>
+            <summary><h3>NS2xUSBDirect<span>Передача файлов между компьютером и microSD по USB</span></h3></summary>
+            <div class="story-head"><time datetime="2026-12-21">Проверено 21 декабря 2026</time><span class="kind experimental">0.6.1-RC1 · кандидат в релиз</span></div>
+            <p>Двустороннее копирование файлов между ПК и картой microSD Express через USB без отдельного приложения на ПК. Автор указывает, что приложение работает с картой, а проверка больших файлов в Windows Explorer ещё не завершена.</p>
+            <div class="story-foot"><a href="https://github.com/blueshockz47/NS2xUSBDirect">Описание разработчика</a></div>
+          </details>
+        </article>
+        <article class="story" data-category="tools">
+          <details>
+            <summary><h3>Checkpoint для Switch 2<span>Альтернативный менеджер сохранений</span></h3></summary>
+            <div class="story-head"><time datetime="2026-12-21">Проверено 21 декабря 2026</time><span class="kind experimental">неофициальный порт</span></div>
+            <p>Неофициальная версия Checkpoint для резервного копирования и восстановления сохранений в совместимой homebrew-среде Switch 2. Это отдельный форк, не основной выпуск проекта. Храните резервную копию отдельно перед восстановлением.</p>
+            <div class="story-foot"><a href="https://github.com/wowilookgood/Checkpoint">Репозиторий порта</a></div>
+          </details>
+        </article>
+        <article class="story" data-category="tools">
+          <details>
+            <summary><h3>NX2-Flow<span>Библиотека и запуск собственных игр</span></h3></summary>
+            <div class="story-head"><time datetime="2026-12-21">Проверено 21 декабря 2026</time><span class="kind experimental">эксперимент · данные автора</span></div>
+            <p>Визуальная библиотека для Switch 2: обложки, организация коллекции и запуск поддерживаемых собственных копий игр Switch 1 и Switch 2. Требует совместимой homebrew-среды; совместимость зависит от конкретной игры. Для Switch 1 существует отдельный вариант nxflow.</p>
+            <div class="story-foot"><a href="https://github.com/Olmectron/nx2-flow">Описание разработчика</a> · <a href="https://github.com/Olmectron/nx2-flow/releases">Выпуски проекта</a></div>
+          </details>
+        </article>
+        <article class="story" data-category="tools">
+          <details>
+            <summary><h3>JKSV-NS2<span>Резервирование и перенос сохранений</span></h3></summary>
+            <div class="story-head"><time datetime="2026-12-21">Проверено 21 декабря 2026</time><span class="kind report">порт для Switch 2 · данные автора</span></div>
+            <p>Порт менеджера сохранений JKSV для Switch 2: резервные копии на карту памяти, восстановление и передача копий на компьютер по локальной сети. Требует совместимой homebrew-среды. Перед восстановлением сохраняйте отдельную резервную копию.</p>
+            <div class="story-foot"><a href="https://github.com/Aster145/JKSV-NS2">Описание разработчика</a> · <a href="https://github.com/Aster145/JKSV-NS2/releases">Выпуски проекта</a></div>
+          </details>
+        </article>
+        <article class="story" data-category="tools">
+          <details>
+            <summary><h3>NX2Linux<span>Локальный запуск Linux и KDE</span></h3></summary>
+              <div class="story-head"><time datetime="2026-12-21">Проверено 21 декабря 2026</time><span class="kind experimental">эксперимент · данные автора</span></div>
+              <p>Проект заявляет локальный запуск Linux и рабочего стола KDE на консоли, без потоковой передачи с компьютера. Автор показывает работу на реальном устройстве, но отмечает низкую скорость и ограничения совместимости. Запуск Steam этим не подтверждён.</p>
+              <div class="story-foot"><a href="https://github.com/EreCore/NX2Linux">Репозиторий и отчёты автора</a></div>
+          </details>
+        </article>
+        <article class="story" data-category="apps">
+          <details>
+            <summary><h3>NS2xN64-Enhanced v1.0.0<span>Эмулятор Nintendo 64</span></h3></summary>
+              <div class="story-head"><time datetime="2026-12-11">11 декабря 2026</time><span class="kind good">авторский тег Stable</span></div>
+              <p>Новый эмулятор N64; сборка добавлена в каталог stock kaiHEN 12 декабря. «Stable» — метка автора, а не независимая проверка совместимости игр.</p>
+              <div class="story-foot">Каталог <a href="#source-18">[18]</a> · релиз <a href="#source-21">[21]</a></div>
+          </details>
+        </article>
+        <article class="story" data-category="apps">
+          <details>
+            <summary><h3>NS2xPCSX v1.0.0<span>Эмулятор PlayStation (PS1)</span></h3></summary>
+              <div class="story-head"><time datetime="2026-12-05">5 декабря 2026</time><span class="kind good">авторский тег Stable</span></div>
+              <p>Эмулятор PS1 для Switch 2. Приложение опубликовано как Stable; для запуска ему требуется собственный BIOS-дамп PS1.</p>
+              <div class="story-foot">Каталог <a href="#source-18">[18]</a> · релиз <a href="#source-20">[20]</a></div>
+          </details>
+        </article>
+        <article class="story" data-category="apps">
+          <details>
+            <summary><h3>NS2xSNES9x v1.3.0<span>Эмулятор SNES</span></h3></summary>
+              <div class="story-head"><time datetime="2026-12-09">9 декабря 2026</time><span class="kind experimental">проверка на консоли нужна</span></div>
+              <p>Новая сборка эмулятора SNES. В release notes сказано, что после сборочных проверок приложение ещё нужно подтвердить на реальном устройстве.</p>
+              <div class="story-foot">Релиз разработчика <a href="#source-22">[22]</a></div>
+          </details>
+        </article>
+        <article class="story" data-category="apps">
+          <details>
+            <summary><h3>melonDS NX2 v1.2<span>Эмулятор Nintendo DS</span></h3></summary>
+              <div class="story-head"><time datetime="2026-12-08">8 декабря 2026</time><span class="kind report">активная разработка</span></div>
+              <p>В release notes указаны исправления сбоев Metroid Prime Hunters и The Legend of Zelda: Phantom Hourglass при OpenGL-рендеринге; это не гарантия совместимости всех игр.</p>
+              <div class="story-foot">Релиз разработчика <a href="#source-9">[9]</a></div>
+          </details>
+        </article>
+        <article class="story" data-category="apps">
+          <details>
+            <summary><h3>RetroArch-S2 v0.5.4<span>Эмуляция нескольких платформ</span></h3></summary>
+              <div class="story-head"><time datetime="2026-12-04">4 декабря 2026</time><span class="kind good">релиз</span></div>
+              <p>Мультисистемная сборка для Switch 2; обновление исправляет зависание PCSX ReARMed при отмене seek-команды Pause.</p>
+              <div class="story-foot">Релиз разработчика <a href="#source-11">[11]</a></div>
+          </details>
+        </article>
+        <article class="story" data-category="apps">
+          <details>
+            <summary><h3>Dolphin-NX2 v1.0.0<span>Эмулятор GameCube и Wii · ранний тест</span></h3></summary>
+              <div class="story-head"><time datetime="2026-11-15">15 ноября 2026</time><span class="kind experimental">ранний тест</span></div>
+              <p>Первая тестовая сборка порта Dolphin для Switch 2. Автор предупреждает ожидать ошибки; не считать стабильным способом запуска игр.</p>
+              <div class="story-foot">Релизы проекта <a href="#source-15">[15]</a></div>
+          </details>
+        </article>
+        <article class="story" data-category="apps">
+          <details>
+            <summary><h3>Полный каталог stock kaiHEN<span>Список приложений для kaiHEN</span></h3></summary>
+              <div class="story-head"><time datetime="2026-12-12">12 декабря 2026</time><span class="kind good">каталог обновлён</span></div>
+              <p>Каталог сообщает о 49 доступных приложениях. В этом выпуске добавлен N64-эмулятор; версии и статус отдельных приложений сверяйте по страницам их авторов.</p>
+              <div class="story-foot">Каталог проекта <a href="#source-18">[18]</a> · база kaiHEN <a href="#source-19">[19]</a></div>
+          </details>
+        </article>
+        <article class="story" data-category="tools">
+          <details>
+            <summary><h3>Обновление системной прошивки через ПК<span>Switch2 Local Update Assistant · с участием Switch 1</span></h3></summary>
+              <div class="story-head"><time datetime="2026-12-12">Проверено 12 декабря</time><span class="kind experimental">узкий сценарий</span></div>
+              <p>Найден сторонний Switch2 Local Update Assistant: авторы описывают офлайн-маршрут с участием ПК и Switch 1 для перехода 22.5.0 → 23.0.1. Это не универсальный прямой PC/USB-обновлятор; откат с 23.6.0 в документации не заявлен. Не считать безопасным для другой версии без отдельного подтверждения.</p>
+              <div class="story-foot">Репозиторий проекта <a href="#source-29">[29]</a></div>
+          </details>
+        </article>
+        <article class="story" data-category="tools">
+          <details>
+            <summary><h3>VersionForge<span>Управление версиями игры</span></h3></summary>
+              <div class="story-head"><time datetime="2026-12-10">Добавлен в каталог 10 декабря</time><span class="kind report">версия игры</span></div>
+              <p>Инструмент управления обновлениями установленной игры, включая выбор версии 1.0.0 и сохранение обновления для обратного восстановления. Это помогает отслеживать версии игры, но не меняет системную прошивку.</p>
+              <div class="story-foot">Описание в релизе каталога <a href="#source-18">[18]</a></div>
+          </details>
+        </article>
+        <article class="story" data-category="tools">
+          <details>
+            <summary><h3>kaiHEN Updater<span>Обновление и перезагрузка kaiHEN</span></h3></summary>
+              <div class="story-head"><time datetime="2026-12-08">Добавлен в каталог 8 декабря</time><span class="kind good">без перезапуска</span></div>
+              <p>Обновляет или перезагружает среду kaiHEN без перезапуска консоли. Это обновление Homebrew-среды, не системной прошивки Nintendo.</p>
+              <div class="story-foot">Описание автора <a href="#source-31">[31]</a> · каталог <a href="#source-18">[18]</a></div>
+          </details>
+        </article>
+        <article class="story" data-category="tools">
+          <details>
+            <summary><h3>Local Update Tool<span>Передача обновлений игр между консолями</span></h3></summary>
+              <div class="story-head"><time datetime="2026-12-12">Проверено 12 декабря</time><span class="kind report">обновления игр</span></div>
+              <p>Проект предназначен для локальной передачи обновлений игр между консолями. Это не обновление системной прошивки; статус проекта и поддерживаемые сценарии нужно сверять с его репозиторием.</p>
+              <div class="story-foot">Репозиторий проекта <a href="#source-30">[30]</a></div>
+          </details>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-block" id="scene" aria-labelledby="scene-title">
+      <div class="section-head"><h2 id="scene-title">Статус сцены</h2></div>
+      <p class="section-desc">kaiHEN обозначен авторами как работа в процессе; версии системы и игр имеют значение. Данные проектов не заменяют независимый тест на консоли.</p>
+      <div class="feed">
+        <article class="story" data-category="entry">
+          <div class="story-head"><time datetime="2026-12-12">Профиль 23.0.1</time><span class="kind report">игровой entrypoint</span></div>
+          <h3>Civilization VII · Switch 1 · game v1.0.0</h3>
+          <p>Указана в документации community-installer для входа в kaiHEN на Switch 2 с системной прошивкой 23.0.1. Первый запуск требует отдельной настройки; авторы описывают autoloader для упрощения последующих запусков.</p>
+          <div class="story-foot">Требования и ограничения <a href="#source-19">[19]</a> · порог первого запуска: высокий по числу зависимостей</div>
+        </article>
+        <article class="story" data-category="entry">
+          <div class="story-head"><time datetime="2026-12-12">Альтернативный маршрут</time><span class="kind report">версия игры важна</span></div>
+          <h3>SmileBASIC 4 · полная версия или демо</h3>
+          <p>macOS-инструмент перечисляет полную версию 4.4.9 и демо 4.4.6 как варианты для Switch 2 на 23.0.1. Это отдельный, версионно-зависимый путь, не универсальная совместимость.</p>
+          <div class="story-foot">Документация инструмента <a href="#source-23">[23]</a></div>
+        </article>
+        <article class="story" data-category="entry">
+          <div class="story-head"><time datetime="2026-12-12">Альтернативный маршрут</time><span class="kind experimental">требования узкие</span></div>
+          <h3>Seedsow Lullaby</h3>
+          <p>Указан в документации другого инструмента как ещё один entrypoint; требуется совместимое сохранение Artemis Launcher. Поддерживаемая версия системной прошивки в этой документации не указана.</p>
+          <div class="story-foot">Документация инструмента <a href="#source-23">[23]</a></div>
+        </article>
+        <article class="story" data-category="entry">
+          <div class="story-head"><time datetime="2026-12-09">Эксперимент</time><span class="kind risk">нестабильно</span></div>
+          <h3>BedROP · Minecraft Bedrock</h3>
+          <p>Проект описывает экспериментальный путь с Minecraft Bedrock для Switch 1 версии 26.62 и ещё одной модифицированной Switch. Автор предупреждает о случайных сбоях чтения и записи; точная поддержка системной прошивки не указана.</p>
+          <div class="story-foot">Репозиторий проекта <a href="#source-2">[2]</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-block" id="daily-updates" data-date="2026-12-21" aria-labelledby="daily-title">
       <div class="section-head">
         <div>
           <div class="section-label">Дневная лента · даты источников сохранены</div>
-          <h2 id="daily-title">Что нового · 19 декабря 2026</h2>
+          <h2 id="daily-title">Новости · срез на 21 декабря 2026</h2>
         </div>
-        <div class="status-note">После настройки расписания в течение дня будут добавляться только новые подтверждённые сведения.</div>
+        <div class="status-note">Датированный срез; даты публикаций указаны в записях.</div>
       </div>
-      <div class="feed daily-feed">
+      <div class="feed daily-feed" id="daily-feed">
+        <article class="story">
+          <div class="story-head"><time datetime="2026-12-20">20 декабря 2026</time><span class="kind experimental">релиз · эксперимент</span></div>
+          <h3>NX2 BreRun 1.2 · тестирование запуска игр Switch 1</h3>
+          <p>Разработчик сообщает об экспериментальном обновлении для поддерживаемых игр Switch 1. Совместимость зависит от конкретной игры; выпуск не означает, что проверены все игры или системные версии.</p>
+          <div class="story-foot"><a href="https://github.com/byizmysh/nx2-brerun/releases/tag/v1.2">Выпуск автора</a></div>
+        </article>
         <article class="story">
           <div class="story-head"><time datetime="2026-12-19">19 декабря</time><span class="kind good">релиз · подтверждено автором</span></div>
           <h3>SW2RPGMGL v0.4.1 · упаковка игр и ускорение RPG Maker</h3>
@@ -126,171 +536,15 @@
       <div id="daily-archive" aria-label="Архив дневных срезов"></div>
     </section>
 
-    <section aria-labelledby="updates-title">
-      <div class="section-head">
-        <div>
-          <div class="section-label">Пробовать и отслеживать</div>
-          <h2 id="updates-title">Сборки и entrypoint’ы</h2>
-        </div>
-        <nav class="filters" aria-label="Фильтр по категории">
-          <button class="filter" type="button" data-filter="all" aria-pressed="true">Всё</button>
-          <button class="filter" type="button" data-filter="apps" aria-pressed="false">Эмуляторы</button>
-          <button class="filter" type="button" data-filter="ports" aria-pressed="false">Порты игр</button>
-          <button class="filter" type="button" data-filter="entry" aria-pressed="false">Вход в Homebrew</button>
-          <button class="filter" type="button" data-filter="launch" aria-pressed="false">Запуск игр Switch 1/2</button>
-          <button class="filter" type="button" data-filter="tools" aria-pressed="false">Удобства</button>
-        </nav>
-      </div>
-
-      <div class="feed" id="feed">
-        <article class="story" data-category="entry">
-          <div class="story-head"><time datetime="2026-12-12">Профиль 23.0.1</time><span class="kind report">игровой entrypoint</span></div>
-          <h3>Civilization VII · Switch 1 · game v1.0.0</h3>
-          <p>Указана в документации community-installer для входа в kaiHEN на Switch 2 с системной прошивкой 23.0.1. Первый запуск требует отдельной настройки; авторы описывают autoloader для упрощения последующих запусков.</p>
-          <div class="story-foot">Требования и ограничения <a href="#source-19">[19]</a> · порог первого запуска: высокий по числу зависимостей</div>
-        </article>
-
-        <article class="story" data-category="entry">
-          <div class="story-head"><time datetime="2026-12-12">Альтернативный маршрут</time><span class="kind report">версия игры важна</span></div>
-          <h3>SmileBASIC 4 · полная версия или демо</h3>
-          <p>macOS-инструмент перечисляет полную версию 4.4.9 и демо 4.4.6 как варианты для Switch 2 на 23.0.1. Это отдельный, версионно-зависимый путь, не универсальная совместимость.</p>
-          <div class="story-foot">Документация инструмента <a href="#source-23">[23]</a></div>
-        </article>
-
-        <article class="story" data-category="entry">
-          <div class="story-head"><time datetime="2026-12-12">Альтернативный маршрут</time><span class="kind experimental">требования узкие</span></div>
-          <h3>Seedsow Lullaby</h3>
-          <p>Указан в документации другого инструмента как ещё один entrypoint; требуется совместимое сохранение Artemis Launcher. Поддерживаемая версия системной прошивки в этой документации не указана.</p>
-          <div class="story-foot">Документация инструмента <a href="#source-23">[23]</a></div>
-        </article>
-
-        <article class="story" data-category="entry">
-          <div class="story-head"><time datetime="2026-12-09">Эксперимент</time><span class="kind risk">нестабильно</span></div>
-          <h3>BedROP · Minecraft Bedrock</h3>
-          <p>Проект описывает экспериментальный путь с Minecraft Bedrock для Switch 1 версии 26.62 и ещё одной модифицированной Switch. Автор предупреждает о случайных сбоях чтения и записи; точная поддержка системной прошивки не указана.</p>
-          <div class="story-foot">Репозиторий проекта <a href="#source-2">[2]</a></div>
-        </article>
-
-        <article class="story" data-category="apps">
-          <div class="story-head"><time datetime="2026-12-11">11 декабря 2026</time><span class="kind good">авторский тег Stable</span></div>
-          <h3>NS2xN64-Enhanced v1.0.0 · Nintendo 64</h3>
-          <p>Новый эмулятор N64; сборка добавлена в каталог stock kaiHEN 12 декабря. «Stable» — метка автора, а не независимая проверка совместимости игр.</p>
-          <div class="story-foot">Каталог <a href="#source-18">[18]</a> · релиз <a href="#source-21">[21]</a></div>
-        </article>
-
-        <article class="story" data-category="apps">
-          <div class="story-head"><time datetime="2026-12-05">5 декабря 2026</time><span class="kind good">авторский тег Stable</span></div>
-          <h3>NS2xPCSX v1.0.0 · PlayStation</h3>
-          <p>Эмулятор PS1 для Switch 2. Приложение опубликовано как Stable; для запуска ему требуется собственный BIOS-дамп PS1.</p>
-          <div class="story-foot">Каталог <a href="#source-18">[18]</a> · релиз <a href="#source-20">[20]</a></div>
-        </article>
-
-        <article class="story" data-category="apps">
-          <div class="story-head"><time datetime="2026-12-09">9 декабря 2026</time><span class="kind experimental">проверка на консоли нужна</span></div>
-          <h3>NS2xSNES9x v1.3.0 · SNES</h3>
-          <p>Новая сборка эмулятора SNES. В release notes сказано, что после сборочных проверок приложение ещё нужно подтвердить на реальном устройстве.</p>
-          <div class="story-foot">Релиз разработчика <a href="#source-22">[22]</a></div>
-        </article>
-
-        <article class="story" data-category="apps">
-          <div class="story-head"><time datetime="2026-12-08">8 декабря 2026</time><span class="kind report">активная разработка</span></div>
-          <h3>melonDS NX2 v1.2 · Nintendo DS</h3>
-          <p>В release notes указаны исправления сбоев Metroid Prime Hunters и The Legend of Zelda: Phantom Hourglass при OpenGL-рендеринге; это не гарантия совместимости всех игр.</p>
-          <div class="story-foot">Релиз разработчика <a href="#source-9">[9]</a></div>
-        </article>
-
-        <article class="story" data-category="apps">
-          <div class="story-head"><time datetime="2026-12-04">4 декабря 2026</time><span class="kind good">релиз</span></div>
-          <h3>RetroArch-S2 v0.5.4 · несколько платформ</h3>
-          <p>Мультисистемная сборка для Switch 2; обновление исправляет зависание PCSX ReARMed при отмене seek-команды Pause.</p>
-          <div class="story-foot">Релиз разработчика <a href="#source-11">[11]</a></div>
-        </article>
-
-        <article class="story" data-category="apps">
-          <div class="story-head"><time datetime="2026-11-15">15 ноября 2026</time><span class="kind experimental">ранний тест</span></div>
-          <h3>Dolphin-NX2 v1.0.0 · GameCube / Wii</h3>
-          <p>Первая тестовая сборка порта Dolphin для Switch 2. Автор предупреждает ожидать ошибки; не считать стабильным способом запуска игр.</p>
-          <div class="story-foot">Релизы проекта <a href="#source-15">[15]</a></div>
-        </article>
-
-        <article class="story" data-category="ports">
-          <div class="story-head"><time datetime="2026-12-12">12 декабря 2026</time><span class="kind report">build 1.0.0-Switch2</span></div>
-          <h3>Need for Speed: Most Wanted (2005)</h3>
-          <p>Немецкую редакцию автор проверил на нескольких гонках; американская пока только загружается. Для USA полный тест игрового процесса ещё не заявлен.</p>
-          <div class="story-foot">Релиз и статус тестов автора <a href="#source-14">[14]</a></div>
-        </article>
-
-        <article class="story" data-category="apps">
-          <div class="story-head"><time datetime="2026-12-12">12 декабря 2026</time><span class="kind good">каталог обновлён</span></div>
-          <h3>Полный каталог stock kaiHEN</h3>
-          <p>Каталог сообщает о 49 доступных приложениях. В этом выпуске добавлен N64-эмулятор; версии и статус отдельных приложений сверяйте по страницам их авторов.</p>
-          <div class="story-foot">Каталог проекта <a href="#source-18">[18]</a> · база kaiHEN <a href="#source-19">[19]</a></div>
-        </article>
-        <article class="story" data-category="launch">
-          <div class="story-head"><time datetime="2026-12-12">Проверено 12 декабря</time><span class="kind report">матрица проекта</span></div>
-          <h3>N Launcher · тесты игр Switch 1 и Switch 2</h3>
-          <p>В матрице указаны конкретные игры и статусы тестирования на реальном Switch 2. Например, для Pokopia авторы отмечают графику, звук, управление, сохранение и загрузку; по другим играм уровень проверки отличается. Это не независимый тест дайджеста и не гарантия полной проходимости.</p>
-          <div class="story-foot">Стабильный релиз v0.0.45 <a href="#source-26">[26]</a> · список проверок <a href="#source-28">[28]</a></div>
-        </article>
-        <article class="story" data-category="launch">
-          <div class="story-head"><time datetime="2026-12-08">В каталоге с 8 декабря</time><span class="kind report">нет полной матрицы</span></div>
-          <h3>NX2 BreRun · ещё один запускатель игр</h3>
-          <p>Описание каталога заявляет запуск игр обеих генераций. Отдельной полной таблицы проверенных названий в этом объявлении нет, поэтому это фиксируется как доступный маршрут, а не как подтверждение совместимости каждой игры.</p>
-          <div class="story-foot">Объявление каталога <a href="#source-18">[18]</a></div>
-        </article>
-        <article class="story" data-category="tools">
-          <div class="story-head"><time datetime="2026-12-12">Проверено 12 декабря</time><span class="kind experimental">узкий сценарий</span></div>
-          <h3>Обновление системной прошивки через ПК</h3>
-          <p>Найден сторонний Switch2 Local Update Assistant: авторы описывают офлайн-маршрут с участием ПК и Switch 1 для перехода 22.5.0 → 23.0.1. Это не универсальный прямой PC/USB-обновлятор; откат с 23.6.0 в документации не заявлен. Не считать безопасным для другой версии без отдельного подтверждения.</p>
-          <div class="story-foot">Репозиторий проекта <a href="#source-29">[29]</a></div>
-        </article>
-        <article class="story" data-category="tools">
-          <div class="story-head"><time datetime="2026-12-10">Добавлен в каталог 10 декабря</time><span class="kind report">версия игры</span></div>
-          <h3>VersionForge</h3>
-          <p>Инструмент управления обновлениями установленной игры, включая выбор версии 1.0.0 и сохранение обновления для обратного восстановления. Это помогает отслеживать версии игры, но не меняет системную прошивку.</p>
-          <div class="story-foot">Описание в релизе каталога <a href="#source-18">[18]</a></div>
-        </article>
-        <article class="story" data-category="tools">
-          <div class="story-head"><time datetime="2026-12-08">Добавлен в каталог 8 декабря</time><span class="kind good">без перезапуска</span></div>
-          <h3>kaiHEN Updater</h3>
-          <p>Обновляет или перезагружает среду kaiHEN без перезапуска консоли. Это обновление Homebrew-среды, не системной прошивки Nintendo.</p>
-          <div class="story-foot">Описание автора <a href="#source-31">[31]</a> · каталог <a href="#source-18">[18]</a></div>
-        </article>
-        <article class="story" data-category="tools">
-          <div class="story-head"><time datetime="2026-12-12">Проверено 12 декабря</time><span class="kind report">обновления игр</span></div>
-          <h3>Local Update Tool</h3>
-          <p>Проект предназначен для локальной передачи обновлений игр между консолями. Это не обновление системной прошивки; статус проекта и поддерживаемые сценарии нужно сверять с его репозиторием.</p>
-          <div class="story-foot">Репозиторий проекта <a href="#source-30">[30]</a></div>
-        </article>
-      </div>
-      <p class="callout"><strong>Как читать:</strong> «Stable» — маркировка разработчика, а не наш тест на консоли. Системная прошивка, версия kaiHEN, версия игры и версия приложения — разные вещи. Здесь только статусы и зависимости; пошаговых инструкций по эксплуатации уязвимостей и игровых образов нет.</p>
-    </section>
-
-    <section aria-labelledby="catalogs-title">
-      <div class="section-head">
-        <div>
-          <div class="section-label">Полные списки · разные значения слова «работает»</div>
-          <h2 id="catalogs-title">Каталоги портов и совместимости</h2>
-        </div>
-      </div>
-      <div class="source-groups">
-        <div class="source-group"><h3>Switch 2 · список проектов и портов</h3><p>Категория Game ports содержит 60 записей на 12 декабря. Это каталог для поиска; статус сборки и запуск сверять в репозитории каждого проекта. <a href="#source-24">Открыть каталог [24]</a>.</p></div>
-        <div class="source-group"><h3>Оригинальная Switch · общий индекс портов</h3><p>SwitchPorts собирает программные порты для первой Nintendo Switch. Это полезный список кандидатов, но не таблица совместимости с Switch 2. <a href="#source-25">Открыть индекс [25]</a>.</p></div>
-        <div class="source-group"><h3>Запуск игр Switch 1/2 на Switch 2</h3><p>N Launcher публикует отдельную матрицу названий, статусов и версий теста. Часть результатов авторская, часть — community-validated; «Working» не обещает прохождение до конца. <a href="#source-28">Открыть матрицу [28]</a>.</p></div>
-      </div>
-      <p class="callout"><strong>Критерий для основной ленты:</strong> запись в каталоге не считается готовым портом. Отдельно отмечаются наличие сборки, тест на реальной консоли и статус конкретной игры.</p>
-    </section>
-
-    <section class="sources-section" aria-labelledby="sources-title">
-      <div class="section-label">Источники</div>
-      <h2 id="sources-title">Первоисточники и каталог</h2>
+    <section class="sources-section" id="sources" aria-labelledby="sources-title">
+      <h2 id="sources-title">Источники и каталог</h2>
       <p class="sources-intro">Основные статусы сверяются по журналу Nintendo и репозиториям авторов. Community-инструменты описывают собственные требования и не являются официальной таблицей поддержки Nintendo.</p>
       <div class="source-groups">
-        <div class="source-group"><h3>Запуск и entrypoint’ы</h3><p><a href="#source-18">Каталог приложений [18]</a>, <a href="#source-19">требования kaiHEN Installer [19]</a>, <a href="#source-32">статус upstream kaiHEN [32]</a>, <a href="#source-23">альтернативные маршруты [23]</a>, <a href="#source-2">BedROP [2]</a>.</p></div>
-        <div class="source-group"><h3>Эмуляторы и порты</h3><p><a href="#source-20">PS1 [20]</a>, <a href="#source-21">Nintendo 64 [21]</a>, <a href="#source-22">SNES [22]</a>, <a href="#source-9">DS [9]</a>, <a href="#source-11">RetroArch [11]</a>, <a href="#source-15">Dolphin [15]</a>, <a href="#source-14">NFS Most Wanted [14]</a>.</p></div>
-        <div class="source-group"><h3>Порты и запуск Switch 1/2</h3><p><a href="#source-24">каталог Switch 2 [24]</a>, <a href="#source-25">индекс Switch 1 [25]</a>, <a href="#source-26">релизы N Launcher [26]</a>, <a href="#source-28">матрица игр [28]</a>.</p></div>
-        <div class="source-group"><h3>Обновления и удобства</h3><p><a href="#source-29">PC-assisted системное обновление [29]</a>, <a href="#source-30">обновления игр [30]</a>, <a href="#source-31">kaiHEN Updater [31]</a>, <a href="#source-18">VersionForge и каталог [18]</a>.</p></div>
-        <div class="source-group"><h3>Форумный радар</h3><p><a href="#source-5">4PDA [5]</a> и <a href="#source-6">GBAtemp [6]</a> — только для обнаружения новых сигналов. Даты конкретных постов проверяются отдельно; совместимость подтверждается по репозиториям и релизам авторов.</p></div>
+        <div class="source-group"><h3>Запуск и entrypoint’ы</h3><ul><li><a href="#source-18">Каталог приложений [18]</a></li><li><a href="#source-19">требования kaiHEN Installer [19]</a></li><li><a href="#source-32">статус upstream kaiHEN [32]</a></li><li><a href="#source-23">альтернативные маршруты [23]</a></li><li><a href="#source-2">BedROP [2]</a></li></ul></div>
+        <div class="source-group"><h3>Эмуляторы и порты</h3><ul><li><a href="#source-20">PS1 [20]</a></li><li><a href="#source-21">Nintendo 64 [21]</a></li><li><a href="#source-22">SNES [22]</a></li><li><a href="#source-9">DS [9]</a></li><li><a href="#source-11">RetroArch [11]</a></li><li><a href="#source-15">Dolphin [15]</a></li><li><a href="#source-14">NFS Most Wanted [14]</a></li></ul></div>
+        <div class="source-group"><h3>Порты и запуск Switch 1/2</h3><ul><li><a href="#source-24">каталог Switch 2 [24]</a></li><li><a href="#source-25">индекс Switch 1 [25]</a></li><li><a href="#source-26">релизы N Launcher [26]</a></li><li><a href="#source-28">матрица игр [28]</a></li></ul></div>
+        <div class="source-group"><h3>Обновления и удобства</h3><ul><li><a href="#source-29">PC-assisted системное обновление [29]</a></li><li><a href="#source-30">обновления игр [30]</a></li><li><a href="#source-31">kaiHEN Updater [31]</a></li><li><a href="#source-18">VersionForge и каталог [18]</a></li></ul></div>
+        <div class="source-group"><h3>Форумный радар</h3><ul><li><a href="#source-5">4PDA</a></li><li><a href="https://gbatemp.net/threads/switch-2-jailbreak.685692/">GBAtemp: Switch 2 jailbreak</a></li><li><a href="https://www.reddit.com/r/switch2hacks/">Reddit: r/switch2hacks</a></li></ul><p>Обсуждения и сигналы для проверки. Сообщения участников и слухи не равны подтверждению разработчика.</p></div>
       </div>
       <details class="all-sources">
         <summary>Все проверенные ссылки</summary>
@@ -338,13 +592,68 @@
     <footer class="footer"><span>Независимый русскоязычный дайджест · ручной выпуск</span><a href="https://github.com/sharybkin/switch2-digest" target="_blank" rel="noopener">Исходный код на GitHub ↗</a></footer>
   </main>
   <script>
-    const buttons = [...document.querySelectorAll('.filter')];
-    const cards = [...document.querySelectorAll('#feed .story')];
-    buttons.forEach(button => button.addEventListener('click', () => {
-      const filter = button.dataset.filter;
-      buttons.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
-      cards.forEach(card => { card.hidden = filter !== 'all' && card.dataset.category !== filter; });
-    }));
+    // В списке есть пропуски: номер ссылки задаёт её постоянный идентификатор.
+    for (const item of document.querySelectorAll('.all-sources li[id^="source-"]')) {
+      item.value = Number(item.id.slice(7));
+    }
+    function revealSource() {
+      const target = document.getElementById(location.hash.slice(1));
+      if (!target) return;
+      const disclosure = target.closest('details');
+      if (disclosure) disclosure.open = true;
+    }
+    addEventListener('hashchange', revealSource);
+    revealSource();
+
+    const nav = document.querySelector('.site-nav');
+    const links = [...nav.querySelectorAll('a')];
+    const sections = links.map(link => document.getElementById(link.hash.slice(1)));
+    let current;
+    function markSection() {
+      const edge = Math.max(0, nav.getBoundingClientRect().bottom) + 32;
+      let index = 0;
+      sections.forEach((section, i) => {
+        if (section.getBoundingClientRect().top <= edge) index = i;
+      });
+      if (current === links[index]) return;
+      if (current) current.removeAttribute('aria-current');
+      current = links[index];
+      current.setAttribute('aria-current', 'location');
+    }
+    function sizeNav() {
+      const height = getComputedStyle(nav).position === 'sticky' ? nav.offsetHeight : 0;
+      document.documentElement.style.setProperty('--nav-space', `${height + 14}px`);
+      markSection();
+    }
+    addEventListener('scroll', markSection, { passive: true });
+    addEventListener('resize', sizeNav);
+    if ('ResizeObserver' in window) new ResizeObserver(sizeNav).observe(nav);
+    sizeNav();
+
+    const query = document.getElementById('app-query');
+    const results = document.querySelector('.search output');
+    const empty = document.querySelector('.empty');
+    const programs = [...document.querySelectorAll('#programs article')];
+    const normalize = text => text.toLowerCase().replaceAll('ё', 'е').trim();
+    function filterPrograms() {
+      const words = normalize(query.value).split(/\s+/);
+      let count = 0;
+      for (const item of programs) {
+        const text = normalize(item.textContent);
+        item.hidden = !words.every(word => text.includes(word));
+        if (!item.hidden) count++;
+      }
+      results.textContent = `${count}/${programs.length}`;
+      empty.hidden = count > 0;
+    }
+    query.addEventListener('input', filterPrograms);
+    empty.querySelector('button').addEventListener('click', () => {
+      query.value = '';
+      filterPrograms();
+      query.focus();
+    });
+    query.closest('.search').hidden = false;
+    filterPrograms();
   </script>
 </body>
 </html>
