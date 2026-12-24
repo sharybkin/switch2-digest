@@ -197,7 +197,7 @@
         </svg>
         Scene Watch
       </div>
-      <a class="edition" href="#daily-updates"><span>К новостям</span><div class="cutoff">Срез на 23 декабря 2026</div></a>
+      <a class="edition" href="#daily-updates"><span>К новостям</span><div class="cutoff">Срез на 24 декабря 2026</div></a>
     </header>
 
     <nav class="site-nav" aria-label="Разделы сайта">
@@ -450,15 +450,45 @@
       </div>
     </section>
 
-    <section class="section-block" id="daily-updates" data-date="2026-12-23" aria-labelledby="daily-title">
+    <section class="section-block" id="daily-updates" data-date="2026-12-24" aria-labelledby="daily-title">
       <div class="section-head">
         <div>
           <div class="section-label">Дневная лента · даты источников сохранены</div>
-          <h2 id="daily-title">Новости · срез на 23 декабря 2026</h2>
+          <h2 id="daily-title">Новости · срез на 24 декабря 2026</h2>
         </div>
         <div class="status-note">Датированный срез; даты публикаций указаны в записях.</div>
       </div>
       <div class="feed daily-feed" id="daily-feed">
+        <article class="story">
+          <div class="story-head"><time datetime="2026-12-24">24 декабря 2026</time><span class="kind good">сборка инструмента · исправления проверены на ПК</span></div>
+          <h3>nds-nx 1.0.2 · сборка игр Nintendo DS для Switch 1</h3>
+          <p>Инструмент на Windows 10/11 превращает данные собственного картриджа Nintendo DS в отдельное приложение для локального запуска на Switch 1 с homebrew. Выпуск исправляет текст в боях Dragon Quest IX и тень Линка в Phantom Hourglass; для исправлений нужно пересобрать игру. Автор проверял эти изменения только на ПК. Совместимость зависит от игры; Switch 2 не подтверждён.</p>
+          <div class="story-foot"><a href="https://github.com/toxicUnicorn/nds-nx/releases/tag/v1.0.2">Релиз и примечания автора</a> · <a href="https://github.com/toxicUnicorn/nds-nx">Возможности и требования</a></div>
+        </article>
+        <article class="story">
+          <div class="story-head"><time datetime="2026-12-23">23 декабря 2026</time><span class="kind good">релиз автора</span></div>
+          <h3>SilkSync 1.1.0 · сохранения Silksong между Switch 1 и ПК</h3>
+          <p>Неофициальная синхронизация по локальной сети теперь показывает все четыре слота, а для ПК появилась бета на Linux x64 наряду с версией для Windows. Нужны Silksong на обоих устройствах и Switch с homebrew. Автор проверил синхронизацию на Switch OLED; достижения Steam на Linux не проверены, Switch 2 не подтверждён.</p>
+          <div class="story-foot"><a href="https://github.com/notrealryan/SilkSync/releases/tag/v1.1.0">Релиз и результаты тестов автора</a> · <a href="https://github.com/notrealryan/SilkSync">Требования проекта</a></div>
+        </article>
+        <article class="story">
+          <div class="story-head"><time datetime="2026-12-23">23 декабря 2026</time><span class="kind good">сборка автора</span></div>
+          <h3>Flipendo 1.11.6 · обновление порта Harry Potter для Switch 2</h3>
+          <p>В локальном порте Harry Potter and the Philosopher’s Stone счётчик и график FPS теперь скрыты по умолчанию, но их можно включить. Готовая сборка для Switch 2 требует совместимой homebrew-среды и файлов собственной ПК-версии; точная прошивка и поддержка Switch 1 не заявлены.</p>
+          <div class="story-foot"><a href="https://github.com/cyberpunkych/hp1-nx2/releases/tag/v1.11.6">Релиз и примечания автора</a></div>
+        </article>
+        <article class="story">
+          <div class="story-head"><time datetime="2026-12-22">22 декабря 2026</time><span class="kind good">ранее пропущено · первый выпуск</span></div>
+          <h3>re_tasm-nx 1.0.0 · The Amazing Spider-Man на Switch 1</h3>
+          <p>Фанатская рекомпиляция версии Xbox 360 запускается локально. Доступна готовая сборка; нужны Switch 1 с Atmosphère и данные собственного диска поддерживаемого издания. Автор измерил около 30 кадров/с в помещениях и 25–30 в городе на штатной частоте в портативном режиме. Возможны подёргивания при первой загрузке новых областей; Switch 2 не подтверждён.</p>
+          <div class="story-foot"><a href="https://github.com/daitama/re_tasm-nx/releases/tag/v1.0.0">Первый релиз автора</a> · <a href="https://github.com/daitama/re_tasm-nx">Тесты и ограничения</a></div>
+        </article>
+      </div>
+      <p class="callout"><strong>Про даты:</strong> дата у каждой записи — дата публикации релиза/объявления либо дата проверки каталога. Старый проект не выдаётся за сегодняшнюю новость. При смене даты предыдущая лента будет сохранена в архиве ниже.</p>
+      <div id="daily-archive" aria-label="Архив дневных срезов">
+        <details data-date="2026-12-23">
+          <summary>23 декабря 2026</summary>
+          <div class="feed">
         <article class="story">
           <div class="story-head"><time datetime="2026-12-23">23 декабря 2026</time><span class="kind good">сборка автора</span></div>
           <h3>Flipendo 1.11.4 · Harry Potter and the Philosopher’s Stone на Switch 2</h3>
@@ -489,9 +519,8 @@
           <p>Порт запускается локально на Switch 1; компьютер нужен для подготовки пакета из собственной поддерживаемой Steam-копии. Сборщик доступен на Windows, macOS и Linux и теперь сам находит папку Steam; в предыдущей бете добавлена поддержка RimWorld 1.7.5041 rev1065. Поддержка Switch 2 и проверка этой версии на консоли не подтверждены.</p>
           <div class="story-foot"><a href="https://github.com/Lazzarov/Colony-NX/releases/tag/v0.20.26-beta.5">Релиз и примечания автора</a> · <a href="https://github.com/Lazzarov/Colony-NX/releases/tag/v0.20.26-beta.4">Поддерживаемые версии Steam</a></div>
         </article>
-      </div>
-      <p class="callout"><strong>Про даты:</strong> дата у каждой записи — дата публикации релиза/объявления либо дата проверки каталога. Старый проект не выдаётся за сегодняшнюю новость. При смене даты предыдущая лента будет сохранена в архиве ниже.</p>
-      <div id="daily-archive" aria-label="Архив дневных срезов">
+          </div>
+        </details>
         <details data-date="2026-12-22">
           <summary>22 декабря 2026</summary>
           <div class="feed">
