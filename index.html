@@ -197,7 +197,7 @@
         </svg>
         Scene Watch
       </div>
-      <a class="edition" href="#daily-updates"><span>К новостям</span><div class="cutoff">Срез на 24 декабря 2026</div></a>
+      <a class="edition" href="#daily-updates"><span>К новостям</span><div class="cutoff">Срез на 25 декабря 2026</div></a>
     </header>
 
     <nav class="site-nav" aria-label="Разделы сайта">
@@ -450,15 +450,51 @@
       </div>
     </section>
 
-    <section class="section-block" id="daily-updates" data-date="2026-12-24" aria-labelledby="daily-title">
+    <section class="section-block" id="daily-updates" data-date="2026-12-25" aria-labelledby="daily-title">
       <div class="section-head">
         <div>
           <div class="section-label">Дневная лента · даты источников сохранены</div>
-          <h2 id="daily-title">Новости · срез на 24 декабря 2026</h2>
+          <h2 id="daily-title">Новости · срез на 25 декабря 2026</h2>
         </div>
         <div class="status-note">Датированный срез; даты публикаций указаны в записях.</div>
       </div>
       <div class="feed daily-feed" id="daily-feed">
+        <article class="story">
+          <div class="story-head"><time datetime="2026-12-24">24 декабря 2026</time><span class="kind good">релиз · тесты автора на консоли</span></div>
+          <h3>NX2PC 0.5.5 · Linux с ускоренной графикой на Switch 2</h3>
+          <p>Преемник NX2Linux запускает Arch Linux ARM и KDE Plasma локально, без стриминга. Автор получил 60 кадров/с на рабочем столе и в гонке SuperTuxKart при 1024×576, проверил звук и видео 1080p в mpv. Есть готовый архив; нужны Switch 2 с работающим homebrew, Mario Kart World в описанном сценарии и от 10 ГБ на microSD. Работа Steam не подтверждена; браузер работает без изоляции процессов, поэтому в нём не стоит открывать неизвестные сайты или входить в важные аккаунты.</p>
+          <div class="story-foot"><a href="https://github.com/EreCore/NX2PC/releases/tag/v0.5.5">Релиз и примечания автора</a></div>
+        </article>
+        <article class="story">
+          <div class="story-head"><time datetime="2026-12-25">25 декабря 2026</time><span class="kind good">стабильный релиз · данные проекта</span></div>
+          <h3>N Launcher 0.0.47 · чётче меню и больше игр в списке</h3>
+          <p>Меню Switch 2 теперь выводится в 1080p на экране консоли и до 4K в доке; библиотеку можно показывать карточками, обложками или списком. Вышедшая в тот же день версия 0.0.46 добавила в матрицу Hollow Knight: Silksong (Switch 2) и Animal Crossing: New Horizons (Switch 1): команда сообщает о запуске на Switch 2, а не о прохождении игр целиком. Требуется работающая homebrew-среда; 4K относится к меню, не к играм.</p>
+          <div class="story-foot"><a href="https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.47">Релиз и примечания автора</a> · <a href="https://github.com/davidkalil10/n-launcher/blob/v0.0.47/docs/COMPATIBILITY.md">Матрица совместимости</a></div>
+        </article>
+        <article class="story">
+          <div class="story-head"><time datetime="2026-12-24">24 декабря 2026</time><span class="kind report">ранее пропущено · первый выпуск</span></div>
+          <h3>DriveClub 0.1.0 · локальный порт игры PS4 на Switch 2</h3>
+          <p>Есть готовая homebrew-сборка. Автор измерил 1080p и 30 кадров/с в доке или при подключённом питании; от батареи в самых тяжёлых гонках — около 21 кадра/с при 720p. Порт повышает частоты, поэтому вентилятор шумит сильнее; на новых трассах возможны подёргивания. Нужны Switch 2 с kaiHEN, около 37 ГБ на карте и собственные данные PS4-версии CUSA00093 с обновлением 1.28.</p>
+          <div class="story-foot"><a href="https://github.com/OverkillLabs3/driveclub-recomp-NX2/releases/tag/v0.1.0">Релиз и примечания автора</a></div>
+        </article>
+        <article class="story">
+          <div class="story-head"><time datetime="2026-12-24">24 декабря 2026</time><span class="kind report">ранее пропущено · сборка автора</span></div>
+          <h3>F.E.A.R. 2 Recomp 0.2.0 · быстрее на Switch 2</h3>
+          <p>В локальном порте реплики больше не обрываются, а управление теперь следует раскладке Xbox 360. Автор сообщает о 40–45 кадрах/с в самых тяжёлых боях при 720p на максимальных настройках. Есть готовая сборка для Switch 2 с работающей homebrew-средой; нужны данные собственной Steam-версии игры (ПК, v1.1).</p>
+          <div class="story-foot"><a href="https://github.com/Hostility554/FEAR2-Recomp/releases/tag/v0.2.0">Релиз и примечания автора</a></div>
+        </article>
+        <article class="story">
+          <div class="story-head"><time datetime="2026-12-23">23 декабря 2026</time><span class="kind report">ранее пропущено · режим проверен в эмуляторе</span></div>
+          <h3>OutRunners 2.0.6 · до четырёх игроков на одной Switch 1</h3>
+          <p>В локальном порте аркадной гонки игроки делят экран и используют отдельные контроллеры. Режим на четверых автор проверил только в эмуляторе, не на реальной Switch; результаты третьего и четвёртого игроков не сохраняются. Есть сборка для Switch 1; нужны homebrew и собственные данные аркадной версии World. Switch 2 не подтверждён.</p>
+          <div class="story-foot"><a href="https://github.com/cheviman/outrunners-port/releases/tag/v2.0.6">Релиз и примечания автора</a></div>
+        </article>
+      </div>
+      <p class="callout"><strong>Про даты:</strong> дата у каждой записи — дата публикации релиза/объявления либо дата проверки каталога. Старый проект не выдаётся за сегодняшнюю новость. При смене даты предыдущая лента будет сохранена в архиве ниже.</p>
+      <div id="daily-archive" aria-label="Архив дневных срезов">
+        <details data-date="2026-12-24">
+          <summary>24 декабря 2026</summary>
+          <div class="feed">
         <article class="story">
           <div class="story-head"><time datetime="2026-12-24">24 декабря 2026</time><span class="kind good">сборка инструмента · исправления проверены на ПК</span></div>
           <h3>nds-nx 1.0.2 · сборка игр Nintendo DS для Switch 1</h3>
@@ -483,9 +519,8 @@
           <p>Фанатская рекомпиляция версии Xbox 360 запускается локально. Доступна готовая сборка; нужны Switch 1 с Atmosphère и данные собственного диска поддерживаемого издания. Автор измерил около 30 кадров/с в помещениях и 25–30 в городе на штатной частоте в портативном режиме. Возможны подёргивания при первой загрузке новых областей; Switch 2 не подтверждён.</p>
           <div class="story-foot"><a href="https://github.com/daitama/re_tasm-nx/releases/tag/v1.0.0">Первый релиз автора</a> · <a href="https://github.com/daitama/re_tasm-nx">Тесты и ограничения</a></div>
         </article>
-      </div>
-      <p class="callout"><strong>Про даты:</strong> дата у каждой записи — дата публикации релиза/объявления либо дата проверки каталога. Старый проект не выдаётся за сегодняшнюю новость. При смене даты предыдущая лента будет сохранена в архиве ниже.</p>
-      <div id="daily-archive" aria-label="Архив дневных срезов">
+          </div>
+        </details>
         <details data-date="2026-12-23">
           <summary>23 декабря 2026</summary>
           <div class="feed">
