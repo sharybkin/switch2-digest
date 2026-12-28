@@ -197,7 +197,7 @@
         </svg>
         Scene Watch
       </div>
-      <a class="edition" href="#daily-updates"><span>К новостям</span><div class="cutoff">Срез на 27 декабря 2026</div></a>
+      <a class="edition" href="#daily-updates"><span>К новостям</span><div class="cutoff">Срез на 28 декабря 2026</div></a>
     </header>
 
     <nav class="site-nav" aria-label="Разделы сайта">
@@ -450,15 +450,81 @@
       </div>
     </section>
 
-    <section class="section-block" id="daily-updates" data-date="2026-12-27" aria-labelledby="daily-title">
+    <section class="section-block" id="daily-updates" data-date="2026-12-28" aria-labelledby="daily-title">
       <div class="section-head">
         <div>
           <div class="section-label">Дневная лента · даты источников сохранены</div>
-          <h2 id="daily-title">Новости · срез на 27 декабря 2026</h2>
+          <h2 id="daily-title">Новости · срез на 28 декабря 2026</h2>
         </div>
         <div class="status-note">Датированный срез; даты публикаций указаны в записях.</div>
       </div>
       <div class="feed daily-feed" id="daily-feed">
+        <article class="story">
+          <div class="story-head"><time datetime="2026-12-28">28 декабря 2026</time><span class="kind experimental">публичная сборка · примечания автора</span></div>
+          <h3>Steamgrator 1.1.0 · поддержка DirectX 12 на Switch 2</h3>
+          <p>Неофициальный клиент Steam запускает совместимые Windows-игры локально через Wine: автор добавил поддержку DirectX 12 через vkd3d-proton и рекомендуемые профили сообщества. Это не стриминг и не гарантия запуска всех игр с DirectX 12. Нужна Switch 2 с работающей homebrew-средой и Wine. В том же окне вышла предварительная 1.1.1, но без описания изменений.</p>
+          <div class="story-foot"><a href="https://github.com/marcussacana/Steamgrator-Switch/releases/tag/1.1.0">Релиз и примечания автора</a> · <a href="https://github.com/marcussacana/Steamgrator-Switch/releases/tag/1.1.1">Предварительная 1.1.1</a></div>
+        </article>
+        <article class="story">
+          <div class="story-head"><time datetime="2026-12-28">28 декабря 2026</time><span class="kind good">публичная сборка · примечания автора</span></div>
+          <h3>Stremio 1.2.0 · HDR и более плавная работа на Switch 2</h3>
+          <p>Версия 1.1.0 добавила вывод HDR вместо преобразования в SDR и аппаратное декодирование 10-битных AV1 и VP9, а также H.264 и VP9 в 4K. В 1.2.0 быстрее загружаются обложки, а выход из 4K-видео больше не ждёт декодер. Нужна Switch 2 с kaiHEN; сборка для Switch 1 не заявлена.</p>
+          <div class="story-foot"><a href="https://github.com/capibawa/nx2-stremio/releases/tag/v1.2.0">Релиз и примечания автора</a> · <a href="https://github.com/capibawa/nx2-stremio/releases/tag/v1.1.0">Изменения в 1.1.0</a></div>
+        </article>
+        <article class="story">
+          <div class="story-head"><time datetime="2026-12-27">27 декабря 2026</time><span class="kind good">публичная сборка · примечания автора</span></div>
+          <h3>NS2Upload 0.0.3 · резервные копии Switch 2 на компьютере</h3>
+          <p>Утилита по локальной сети хранит версии сохранений и файлов homebrew, а также передаёт папки на карту памяти. Нужны Switch 2 с kaiHEN и клиент для Windows, macOS или Linux. Автор указывает тесты на одной консоли с 23.0.1. Версия 0.0.3 не даёт подмешать недокачанные файлы к новой одноимённой папке. Это не подтверждённый перенос сохранений между Switch 1 и Switch 2; сами игры в копии не входят.</p>
+          <div class="story-foot"><a href="https://github.com/phantomptr/ns2upload/releases/tag/v0.0.3">Релиз и примечания автора</a> · <a href="https://github.com/phantomptr/ns2upload">Возможности и требования</a></div>
+        </article>
+        <article class="story">
+          <div class="story-head"><time datetime="2026-12-28">28 декабря 2026</time><span class="kind experimental">инструмент портирования · проверка на консоли ожидается</span></div>
+          <h3>CoffeePort 0.4.36 · порты Wii U на Switch 2</h3>
+          <p>Утилита на Windows x64 собирает локальные порты из файлов собственной игры Wii U. Обновление упрощает возврат из игры в библиотеку, но уже собранным портам нужно отдельно обновить среду выполнения. Нужна Switch 2 с homebrew и поддержкой NextLoad. Автор проверил новую комбинацию на ПК; на консоли её ещё предстоит проверить. Совместимость зависит от игры и издания.</p>
+          <div class="story-foot"><a href="https://github.com/coldbreathAI/CoffeePort/releases/tag/v0.4.36">Релиз и примечания автора</a> · <a href="https://github.com/coldbreathAI/CoffeePort/blob/v0.4.36/docs/COMPATIBILITY.md">Совместимость по играм</a></div>
+        </article>
+        <article class="story">
+          <div class="story-head"><time datetime="2026-12-27">27 декабря 2026</time><span class="kind experimental">набор для сборки · новые функции проверены в эмуляторе</span></div>
+          <h3>Metroid Prime: Trilogy 0.2 · нативные порты для Switch 1</h3>
+          <p>Набор собирает порты из собственной американской Wii-копии Trilogy (R3ME01). Общее меню показывает прогресс Prime 1 и 2 и передаёт выбранную сложность в новую игру. Исправлен сбой у станции сохранения в Prime 1; Prime 3 не менялась. Автор проверил нововведения только в эмуляторе; поддержка Switch 2 не подтверждена.</p>
+          <div class="story-foot"><a href="https://github.com/jrigdon1/PrimeTrilogyNX/releases/tag/v0.2">Релиз и примечания автора</a></div>
+        </article>
+        <article class="story">
+          <div class="story-head"><time datetime="2026-12-28">28 декабря 2026</time><span class="kind good">первый выпуск · данные автора</span></div>
+          <h3>Juiced 2: Hot Import Nights · нативные гонки на Switch 1</h3>
+          <p>Порт версии Xbox 360 запускается на консоли без эмулятора и стриминга. Автор указывает лимит 30 кадров/с без разгона, 720p в портативном режиме и 1080p в доке. Доступна сборка, но для запуска нужны данные собственной копии игры, Title Update 1 и homebrew. Поддержка Switch 2 не заявлена.</p>
+          <div class="story-foot"><a href="https://github.com/EN07Z/juiced2-nx/releases/tag/v1.0.0">Релиз и примечания автора</a></div>
+        </article>
+        <article class="story">
+          <div class="story-head"><time datetime="2026-12-27">27 декабря 2026</time><span class="kind good">публичная сборка · примечания автора</span></div>
+          <h3>WWE SmackDown vs. Raw 2007 · порт Switch 1 получил поддержку модов</h3>
+          <p>Версия 1.1.0 добавляет моды без замены оригинальных файлов игры и устраняет рывки, усиливавшиеся по ходу матча. При крупных пиротехнических эффектах в выходах на ринг с включённым режимом 60 кадров/с частота может падать. Нужны файлы собственной Xbox 360-копии и Switch 1 с homebrew; поддержки Switch 2 автор не заявлял.</p>
+          <div class="story-foot"><a href="https://github.com/seaman-271/SvR2007-NX/releases/tag/1.1.0">Релиз и примечания автора</a> · <a href="https://github.com/seaman-271/SvR2007-NX">Данные игры и тесты автора</a></div>
+        </article>
+        <article class="story">
+          <div class="story-head"><time datetime="2026-12-27">27 декабря 2026</time><span class="kind report">ранее пропущено · тест на Switch Lite</span></div>
+          <h3>Kirby Air Ride 0.1.2 · нативный порт GameCube для Switch 1</h3>
+          <p>Тестировщик запустил порт на физической Switch Lite и описал игру как плавную. Точную частоту кадров и прохождение всей игры не проверяли. Доступен набор для самостоятельной сборки из собственной американской версии игры для GameCube (GKYE01); готового исполняемого файла нет. Поддержка Switch 2 не подтверждена.</p>
+          <div class="story-foot"><a href="https://github.com/dimadibil1337-a11y/KirbyAirRide-NX/releases/tag/v0.1.2">Релиз и примечания автора</a></div>
+        </article>
+        <article class="story">
+          <div class="story-head"><time datetime="2026-12-26">26 декабря 2026</time><span class="kind report">ранее пропущено · релиз и данные автора</span></div>
+          <h3>Family Guy: Back to the Multiverse · нативный порт для Switch 1</h3>
+          <p>Рекомпиляция версии Xbox 360 работает локально. Автор сообщает примерно 29 кадров/с на штатных частотах с просадками до 24 в тяжёлых сценах и предупреждает о кратких рывках при первом появлении некоторых эффектов. Есть готовая сборка; нужны собственная копия игры, Windows для подготовки шейдеров и Switch 1 с homebrew. Работа на Switch 2 не подтверждена.</p>
+          <div class="story-foot"><a href="https://github.com/16bryxn/familyguy-nx/releases/tag/v0.1.0">Релиз и примечания автора</a></div>
+        </article>
+        <article class="story">
+          <div class="story-head"><time datetime="2026-12-27">27 декабря 2026</time><span class="kind report">ранее пропущено · отдельные сборки Switch 1 и 2</span></div>
+          <h3>Sonic Riders Rebuilt 0.16.4 · исправления гоночного интерфейса</h3>
+          <p>В рекомпиляции исправлено отображение шкалы ускорения с пакетами HD-текстур. Автор выложил отдельные сборки для Switch 1 и Switch 2; Switch 2 по-прежнему экспериментальная и без онлайна, поэтому сетевые исправления релиза к ней не относятся. Нужна собственная американская копия Sonic Riders для GameCube и подходящая homebrew-среда.</p>
+          <div class="story-foot"><a href="https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.16.4">Релиз и примечания автора</a></div>
+        </article>
+      </div>
+      <p class="callout"><strong>Про даты:</strong> дата у каждой записи — дата публикации релиза/объявления либо дата проверки каталога. Старый проект не выдаётся за сегодняшнюю новость. При смене даты предыдущая лента будет сохранена в архиве ниже.</p>
+      <div id="daily-archive" aria-label="Архив дневных срезов">
+        <details data-date="2026-12-27">
+          <summary>27 декабря 2026</summary>
+          <div class="feed">
         <article class="story">
           <div class="story-head"><time datetime="2026-12-26">26 декабря 2026</time><span class="kind experimental">публичная сборка · примечания автора</span></div>
           <h3>Steamgrator 1.0.19 · игры Steam запускаются на Switch 2</h3>
@@ -489,9 +555,8 @@
           <p>В версии 1.0.0 автор заявляет 60 кадров/с без разгона: 720p в портативном режиме и 1080p в доке. Веб-установщик собирает порт из файлов собственной копии для Xbox 360 без обновлений игры; на консоли нужно homebrew и запуск с доступом к четырём ядрам. Работа на Switch 2 не подтверждена.</p>
           <div class="story-foot"><a href="https://github.com/JohnJames29/Street12-NX/releases/tag/v1.0.0">Релиз и примечания автора</a></div>
         </article>
-      </div>
-      <p class="callout"><strong>Про даты:</strong> дата у каждой записи — дата публикации релиза/объявления либо дата проверки каталога. Старый проект не выдаётся за сегодняшнюю новость. При смене даты предыдущая лента будет сохранена в архиве ниже.</p>
-      <div id="daily-archive" aria-label="Архив дневных срезов">
+          </div>
+        </details>
         <details data-date="2026-12-26">
           <summary>26 декабря 2026</summary>
           <div class="feed">
