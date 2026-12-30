@@ -197,7 +197,7 @@
         </svg>
         Scene Watch
       </div>
-      <a class="edition" href="#daily-updates"><span>К новостям</span><div class="cutoff">Срез на 29 декабря 2026</div></a>
+      <a class="edition" href="#daily-updates"><span>К новостям</span><div class="cutoff">Срез на 30 декабря 2026</div></a>
     </header>
 
     <nav class="site-nav" aria-label="Разделы сайта">
@@ -450,15 +450,81 @@
       </div>
     </section>
 
-    <section class="section-block" id="daily-updates" data-date="2026-12-29" aria-labelledby="daily-title">
+    <section class="section-block" id="daily-updates" data-date="2026-12-30" aria-labelledby="daily-title">
       <div class="section-head">
         <div>
           <div class="section-label">Дневная лента · даты источников сохранены</div>
-          <h2 id="daily-title">Новости · срез на 29 декабря 2026</h2>
+          <h2 id="daily-title">Новости · срез на 30 декабря 2026</h2>
         </div>
         <div class="status-note">Датированный срез; даты публикаций указаны в записях.</div>
       </div>
       <div class="feed daily-feed" id="daily-feed">
+        <article class="story">
+          <div class="story-head"><time datetime="2026-12-29">29 декабря 2026</time><span class="kind good">публичный выпуск · Switch 2</span></div>
+          <h3>kaiHEN 1.0.0 · меньше перезагрузок и менеджер пакетов</h3>
+          <p>Плагины и среду теперь можно перезагружать из обновлённого hbmenu; добавили менеджер пакетов hpak и отчёты о сбоях для разработчиков. Целевая системная прошивка — 23.0.1; это версия среды, а не обновление Nintendo. Авторы предупреждают, что многие прежние загрузчики требуют обновления; поддержка 23.6.0 не заявлена.</p>
+          <div class="story-foot"><a href="https://github.com/ouncebrew/kaihen/releases/tag/1.0.0">Релиз и примечания автора</a></div>
+        </article>
+        <article class="story">
+          <div class="story-head"><time datetime="2026-12-29">29 декабря 2026</time><span class="kind experimental">экспериментальный плагин · Switch 2</span></div>
+          <h3>Home Tiles 0.3.0 · приложения прямо из меню HOME</h3>
+          <p>Плагин выводит отдельные плитки homebrew на главный экран; приложение-компаньон позволяет их скрывать и возвращать. В 0.3.0 исправили запуск некоторых установленных игр и обновлённых картриджных игр при работающем плагине. Нужны прошивка 23.0.1 и свежая сборка ветки main kaiHEN; автор предупреждает, что плагин изменяет базу меню консоли.</p>
+          <div class="story-foot"><a href="https://github.com/ItsNerisma/sw2-home-tiles/releases/tag/v0.3.0">Релиз и примечания автора</a></div>
+        </article>
+        <article class="story">
+          <div class="story-head"><time datetime="2026-12-29">29 декабря 2026</time><span class="kind experimental">предварительная сборка · Switch 1 и 2</span></div>
+          <h3>Ultrahand 2.7.0 · оверлей впервые для Switch 2</h3>
+          <p>Отдельная сборка для Switch 2 показывает сведения о системе поверх игры, поддерживает более чёткий интерфейс и открытие долгим нажатием C. Нужен уже работающий kaiHEN 1.0.0 или новее. Снимки экрана с оверлеем на Switch 2 не поддерживаются; для Switch 1 есть отдельный архив.</p>
+          <div class="story-foot"><a href="https://github.com/ppkantorski/Ultrahand-Overlay/releases/tag/v2.7.0">Релиз и примечания автора</a></div>
+        </article>
+        <article class="story">
+          <div class="story-head"><time datetime="2026-12-29">29 декабря 2026</time><span class="kind good">публичная сборка · Switch 2</span></div>
+          <h3>nx2-imgui 0.11.1 · счётчик кадров на новом kaiHEN</h3>
+          <p>Для подсчёта FPS на kaiHEN 1.0.0 и новее автор требует отдельный Lite Salt; на момент проверки у него нет готового релиза. Без него доступны данные о температуре, батарее и загрузке GPU. Автор советует не запускать этот оверлей вместе с Ultrahand.</p>
+          <div class="story-foot"><a href="https://github.com/capibawa/nx2-imgui/releases/tag/v0.11.1">Релиз и примечания автора</a></div>
+        </article>
+        <article class="story">
+          <div class="story-head"><time datetime="2026-12-30">30 декабря 2026</time><span class="kind good">публичная сборка · Switch 2</span></div>
+          <h3>nx2upload 0.1.3 · быстрее по Wi-Fi и копии сохранений картриджных игр</h3>
+          <p>Утилита для Switch 2 с kaiHEN и Companion объединяет сохранения игры в одном списке и позволяет делать копии сохранений картриджных игр. Новая передача по Wi-Fi работает и через веб-интерфейс с телефона, но не шифруется: используйте только доверенную локальную сеть. Перенос сохранений на Switch 1 не заявлен.</p>
+          <div class="story-foot"><a href="https://github.com/nx2upload/nx2upload/releases/tag/v0.1.3">Релиз и примечания автора</a></div>
+        </article>
+        <article class="story">
+          <div class="story-head"><time datetime="2026-12-30">30 декабря 2026</time><span class="kind good">публичная сборка · Switch 2</span></div>
+          <h3>NS2Upload 0.0.5 · автообнаружение консоли и обновления</h3>
+          <p>Версия 0.0.4 научилась находить Switch 2 в локальной сети при смене IP; 0.0.5 добавила проверку новых версий и обновление программы с компьютера. Сохранения и настройки при обновлении остаются, по данным автора. Нужны уже работающий kaiHEN и клиент для Windows, macOS или Linux. Это отдельный проект, не nx2upload.</p>
+          <div class="story-foot"><a href="https://github.com/phantomptr/ns2upload/releases/tag/v0.0.5">Релиз и примечания автора</a></div>
+        </article>
+        <article class="story">
+          <div class="story-head"><time datetime="2026-12-29">29 декабря 2026</time><span class="kind experimental">сборка из своих данных · Switch 1</span></div>
+          <h3>Dragon Age: Origins и Dragon Age II · два локальных порта</h3>
+          <p>Автор опубликовал первые выпуски рекомпиляций версий Xbox 360 для оригинальной Switch. Готовых NRO нет: нужны собственные копии игр и соответствующие обновления Xbox 360; сборку автор проверял только на Intel Mac. В Origins проверен участок Остагара на консоли; в Dragon Age II — только начало, без проверки остальной кампании. Поддержка Switch 2 не заявлена.</p>
+          <div class="story-foot"><a href="https://github.com/Chazq2023/DAO2-NX/releases/tag/v0.1.0">Релиз и примечания автора</a> · <a href="https://github.com/Chazq2023/DAO-NX/releases/tag/v0.1.0">Релиз Dragon Age: Origins</a></div>
+        </article>
+        <article class="story">
+          <div class="story-head"><time datetime="2026-12-29">29 декабря 2026</time><span class="kind good">публичная сборка · Switch 1</span></div>
+          <h3>Prince of Persia: The Two Thrones · версия Xbox на Switch 1</h3>
+          <p>Нативная рекомпиляция, не эмулятор. Автор заявляет 720p и 60 кадров/с в портативном режиме на штатных частотах; режим док-станции пока проверялся только в эмуляторе. Нужны собственная копия игры для первой Xbox и Switch с homebrew. Поддержка Switch 2 не заявлена.</p>
+          <div class="story-foot"><a href="https://github.com/barelyagamer/reT2T-Switch/releases/tag/v1.0">Релиз и примечания автора</a></div>
+        </article>
+        <article class="story">
+          <div class="story-head"><time datetime="2026-12-29">29 декабря 2026</time><span class="kind good">публичная сборка · Switch 1</span></div>
+          <h3>Alien Shooter 2: Reloaded · порт ПК-версии для Switch 1</h3>
+          <p>Опубликована готовая сборка с управлением двумя стиками. По тесту автора на консоли — 40–47 кадров/с в игре с автоматической настройкой частот. Нужны собственные файлы ПК-версии и homebrew-среда с полным объёмом памяти; Switch 2 не заявлена.</p>
+          <div class="story-foot"><a href="https://github.com/Bonanno1234/AlienShooter2-NX/releases/tag/v1.0.0">Релиз и примечания автора</a></div>
+        </article>
+        <article class="story">
+          <div class="story-head"><time datetime="2026-12-29">29 декабря 2026</time><span class="kind experimental">публичная сборка · Switch 1</span></div>
+          <h3>Tony Hawk’s Underground · порт с GameCube на Switch 1</h3>
+          <p>Доступна первая сборка; нужен собственный американский образ GameCube. Автор отмечает, что на штатных частотах производительность нестабильна; полное прохождение сюжетного режима не подтверждено. Сборка для Switch 2 не заявлена.</p>
+          <div class="story-foot"><a href="https://github.com/seaman-271/THUG-NX/releases/tag/1.0.0">Релиз и примечания автора</a></div>
+        </article>
+      </div>
+      <p class="callout"><strong>Про даты:</strong> дата у каждой записи — дата публикации релиза/объявления либо дата проверки каталога. Старый проект не выдаётся за сегодняшнюю новость. При смене даты предыдущая лента будет сохранена в архиве ниже.</p>
+      <div id="daily-archive" aria-label="Архив дневных срезов">
+        <details data-date="2026-12-29">
+          <summary>29 декабря 2026</summary>
+          <div class="feed">
         <article class="story">
           <div class="story-head"><time datetime="2026-12-29">29 декабря 2026</time><span class="kind good">публичная сборка · примечания автора</span></div>
           <h3>nx2upload 0.1.1 · управление Switch 2 по USB</h3>
@@ -507,9 +573,8 @@
           <p>Автор выпустил готовый архив порта первой и второй God of War под kaiHEN. Нужны собственные файлы американской PS Vita-версии 1.00 и около 4 ГБ на карте. Версия 1.6 исправляет ряд зависаний при запуске и ошибок при выходе; полное прохождение не подтверждено.</p>
           <div class="story-foot"><a href="https://github.com/Hope-Goblin/GowCollectionNx2/releases/tag/v1.6-sd">Релиз и примечания автора</a></div>
         </article>
-      </div>
-      <p class="callout"><strong>Про даты:</strong> дата у каждой записи — дата публикации релиза/объявления либо дата проверки каталога. Старый проект не выдаётся за сегодняшнюю новость. При смене даты предыдущая лента будет сохранена в архиве ниже.</p>
-      <div id="daily-archive" aria-label="Архив дневных срезов">
+          </div>
+        </details>
         <details data-date="2026-12-28">
           <summary>28 декабря 2026</summary>
           <div class="feed">
